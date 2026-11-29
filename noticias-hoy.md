@@ -1,13 +1,13 @@
-# Frecuencia Diaria — sábado 28 de noviembre de 2026
+# Frecuencia Diaria — domingo 29 de noviembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Hoy es la jornada de reflexión en España, el día de calma antes de las elecciones generales del domingo 29 de noviembre, así que la nota de Mundo sobre el proceso electoral se actualizó para reflejarlo. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Hoy España vota en las elecciones generales anticipadas, así que la nota de Mundo sobre el proceso electoral se actualizó para reflejar la jornada de votación. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
-- **España vive la jornada de reflexión, el último día de calma antes de las elecciones generales del domingo 29 de noviembre.**
-  La campaña terminó a la medianoche del viernes y los partidos ya no pueden pedir el voto ni hacer actos públicos hasta que se abran los colegios electorales. El último promedio de encuestas permitido por ley, publicado antes del cierre el 23 de noviembre, daba al PP un 31 por ciento frente al 27,7 por ciento del PSOE, una diferencia dentro del margen de error, con Vox en torno al 19 por ciento.
+- **España vota hoy en unas elecciones generales anticipadas que definirán si gobierna el PP o el PSOE.**
+  Los colegios electorales abrieron a las nueve de la mañana y cierran a las ocho de la noche, hora en la que el Ministerio del Interior empezará a difundir el escrutinio provisional de los 350 escaños del Congreso y los senadores. El último promedio de encuestas permitido por ley daba al PP un 31 por ciento frente al 27,7 por ciento del PSOE, una diferencia dentro del margen de error, con Vox en torno al 19 por ciento.
 
 - **España aprueba, un día después de la huelga general, medidas que suspenden hasta 2030 los desalojos de personas vulnerables y limitan a los fondos «buitre».**
   La Diputación Permanente del Congreso convalidó los decretos tras el rechazo previo del Parlamento. El PP, favorito en las encuestas para las elecciones generales del 29 de noviembre, se comprometió a derogarlos si gana, por lo que su vigencia podría depender del resultado electoral.
@@ -56,6 +56,7 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
 ## Fuentes
 
+- [Ministerio del Interior (mundo, dispositivo de escrutinio provisional de las elecciones del 29N)](https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/)
 - [Articulo14 (mundo, calendario electoral del 29N: jornada de reflexión y votación)](https://www.articulo14.es/politica/calendario-electoral-del-29n-fechas-clave-de-la-campana-jornada-de-reflexion-y-votacion-20261117.html)
 - [Democrata.es (mundo, encuesta 40dB acorta distancia entre PP y PSOE)](https://www.democrata.es/encuestas/elecciones-generales/encuesta-elecciones-generales-pp-pierde-seis-escanos-psoe-recorta-distancias/)
 - [Democrata.es (mundo, tracking diario Sigma Dos para las elecciones del 29N)](https://www.democrata.es/demodata/tracking-diario-sigma-dos-elecciones-29n/)
