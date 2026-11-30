@@ -1,16 +1,16 @@
-# Frecuencia Diaria — domingo 29 de noviembre de 2026
+# Frecuencia Diaria — lunes 30 de noviembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Hoy España vota en las elecciones generales anticipadas, así que la nota de Mundo sobre el proceso electoral se actualizó para reflejar la jornada de votación. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con los resultados de la noche electoral en España (PP gana, mayoría de PP+Vox+UPN), según el recuento de la noche, que podría variar levemente en el escrutinio definitivo. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
-- **España vota hoy en unas elecciones generales anticipadas que definirán si gobierna el PP o el PSOE.**
-  Los colegios electorales abrieron a las nueve de la mañana y cierran a las ocho de la noche, hora en la que el Ministerio del Interior empezará a difundir el escrutinio provisional de los 350 escaños del Congreso y los senadores. El último promedio de encuestas permitido por ley daba al PP un 31 por ciento frente al 27,7 por ciento del PSOE, una diferencia dentro del margen de error, con Vox en torno al 19 por ciento.
+- **El PP gana las elecciones generales en España con alrededor del 32,5 por ciento de los votos, y junto con Vox y UPN sumaría mayoría absoluta.**
+  Según el escrutinio de la noche electoral, el PP obtuvo unos 132 escaños y el PSOE quedó segundo con 116, cinco menos que en 2023. Vox habría logrado unos 52 diputados, lo que junto a los dos de UPN daría al bloque de la derecha unos 186 escaños, por encima de los 176 necesarios, lo que abriría la puerta a una investidura de Alberto Núñez Feijóo como presidente del Gobierno. Las cifras son del recuento de la noche y podrían variar levemente en el escrutinio definitivo.
 
-- **España aprueba, un día después de la huelga general, medidas que suspenden hasta 2030 los desalojos de personas vulnerables y limitan a los fondos «buitre».**
-  La Diputación Permanente del Congreso convalidó los decretos tras el rechazo previo del Parlamento. El PP, favorito en las encuestas para las elecciones generales del 29 de noviembre, se comprometió a derogarlos si gana, por lo que su vigencia podría depender del resultado electoral.
+- **La vigencia de los decretos que suspenden desalojos hasta 2030 y limitan a los fondos «buitre» en España queda en duda tras el triunfo del PP.**
+  El PP se había comprometido durante la campaña a derogar esas medidas de vivienda si llegaba al Gobierno, por lo que su futuro dependerá ahora de las negociaciones para formar el nuevo Ejecutivo.
 
 - **Pedro Sánchez rechaza, en plena campaña electoral, el plan de cinco países europeos para abrir un centro de expulsión de migrantes en Ruanda.**
   «A eso ya no le veo ni futuro ni humanidad, no es la solución», dijo el presidente del Gobierno en funciones sobre la propuesta de Alemania, Dinamarca, Grecia, Austria y los Países Bajos, que lo deja cada vez más aislado dentro de la Unión Europea en el debate migratorio.
@@ -56,13 +56,13 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
 ## Fuentes
 
+- [The Objective (mundo, resultados de las elecciones generales: escaños, votos y participación del 29-N)](https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/)
+- [elDiario.es (mundo, última hora de las elecciones generales 2026: Vox, Senado y mayoría)](https://eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html)
 - [Ministerio del Interior (mundo, dispositivo de escrutinio provisional de las elecciones del 29N)](https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/)
-- [Articulo14 (mundo, calendario electoral del 29N: jornada de reflexión y votación)](https://www.articulo14.es/politica/calendario-electoral-del-29n-fechas-clave-de-la-campana-jornada-de-reflexion-y-votacion-20261117.html)
 - [Democrata.es (mundo, encuesta 40dB acorta distancia entre PP y PSOE)](https://www.democrata.es/encuestas/elecciones-generales/encuesta-elecciones-generales-pp-pierde-seis-escanos-psoe-recorta-distancias/)
 - [Democrata.es (mundo, tracking diario Sigma Dos para las elecciones del 29N)](https://www.democrata.es/demodata/tracking-diario-sigma-dos-elecciones-29n/)
 - [Al Jazeera (mundo, España aprueba reformas de vivienda tras la huelga general)](https://www.aljazeera.com/news/2026/11/12/spain-approves-housing-reforms-after-nationwide-strike-over-costs)
 - [Bolsamanía (mundo, el Congreso aprueba el decreto de medidas de vivienda)](https://www.bolsamania.com/noticias/economia/congreso-aprueba-decreto-medidas-vivienda-deja-caer-alquiler-indefinido--24146538.html)
-- [Democrata.es (mundo, promedio de encuestas para las elecciones generales)](https://www.democrata.es/encuestas/elecciones-generales/promedio-encuestas-elecciones-generales-adelanto-electoral-2026/)
 - [Euronews (mundo, Sánchez rechaza el plan de deportación de migrantes a Ruanda)](https://es.euronews.com/2026/11/17/pedro-sanchez-rechaza-plan-deportacion-inmigrantes-ruanda)
 - [RTP (mundo, Sánchez critica el plan europeo de deportar migrantes a Ruanda)](https://www.rtp.pt/noticias/mundo/nao-e-a-solucao-sanchez-critica-plano-europeu-de-deportar-migrantes-para-o-ruanda_n1779632)
 - [Pasquale Pillitteri (economía, FMI y riesgo de burbuja de IA)](https://pasqualepillitteri.it/es/news/24794/burbuja-ia-fmi-avisa-650000-millones-deuda-nasdaq-cae)
