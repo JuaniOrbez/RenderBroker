@@ -1,8 +1,8 @@
-# Frecuencia Diaria — martes 1 de diciembre de 2026
+# Frecuencia Diaria — miércoles 2 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: No hubo cobertura nueva verificable hoy en ninguna de las cuatro categorías (aún no hay novedades sobre una investidura en España tras las elecciones del 29N), así que esta edición mantiene el contenido de la última edición confirmada.*
+*Nota: No hubo cobertura nueva verificable hoy en ninguna de las cuatro categorías (aún no hay novedades sobre una investidura en España tras las elecciones del 29N; la próxima reunión de la Fed es el 8-9 de diciembre), así que esta edición mantiene el contenido de la última edición confirmada.*
 
 ## Mundo
 
