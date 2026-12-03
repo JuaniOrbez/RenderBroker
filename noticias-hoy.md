@@ -1,4 +1,4 @@
-# Frecuencia Diaria — miércoles 2 de diciembre de 2026
+# Frecuencia Diaria — jueves 3 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
