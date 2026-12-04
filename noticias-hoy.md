@@ -1,27 +1,27 @@
-# Frecuencia Diaria — jueves 3 de diciembre de 2026
+# Frecuencia Diaria — viernes 4 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: No hubo cobertura nueva verificable hoy en ninguna de las cuatro categorías (aún no hay novedades sobre una investidura en España tras las elecciones del 29N; la próxima reunión de la Fed es el 8-9 de diciembre), así que esta edición mantiene el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con la dimisión de Pedro Sánchez como líder del PSOE y el cierre de la frontera de Estonia con Rusia. Economía y Tecnología se actualizan con el repunte de Wall Street y la comparecencia de Jensen Huang ante el Congreso de EE. UU. Política no tuvo cobertura nueva verificable hoy, así que mantiene el contenido de la última edición confirmada.*
 
 ## Mundo
 
+- **Pedro Sánchez dimite como secretario general del PSOE y anuncia que no recogerá su acta de diputado tras la derrota electoral del 29 de noviembre.**
+  Sánchez presentó su renuncia en la Ejecutiva Federal del partido, que caerá a 116 diputados, y también dejó la presidencia de la Internacional Socialista. Una comisión gestora dirigirá el PSOE hasta que se celebre un congreso tras las próximas elecciones autonómicas y municipales, mientras Sánchez sigue como presidente del Gobierno en funciones hasta la investidura de Alberto Núñez Feijóo.
+
+- **Estonia cierra su frontera terrestre con Rusia durante al menos seis meses tras acusar a Moscú de ordenar un intento de sabotaje.**
+  Los servicios de seguridad estonios atribuyen al GRU, la inteligencia militar rusa, un intento fallido de ataque incendiario contra una empresa de tecnología de defensa. Rusia niega las acusaciones y habla de «rusofobia», mientras aliados de la OTAN como Polonia advierten que no se pueden descartar nuevas provocaciones rusas contra la alianza.
+
 - **El PP gana las elecciones generales en España con alrededor del 32,5 por ciento de los votos, y junto con Vox y UPN sumaría mayoría absoluta.**
-  Según el escrutinio de la noche electoral, el PP obtuvo unos 132 escaños y el PSOE quedó segundo con 116, cinco menos que en 2023. Vox habría logrado unos 52 diputados, lo que junto a los dos de UPN daría al bloque de la derecha unos 186 escaños, por encima de los 176 necesarios, lo que abriría la puerta a una investidura de Alberto Núñez Feijóo como presidente del Gobierno. Las cifras son del recuento de la noche y podrían variar levemente en el escrutinio definitivo.
-
-- **La vigencia de los decretos que suspenden desalojos hasta 2030 y limitan a los fondos «buitre» en España queda en duda tras el triunfo del PP.**
-  El PP se había comprometido durante la campaña a derogar esas medidas de vivienda si llegaba al Gobierno, por lo que su futuro dependerá ahora de las negociaciones para formar el nuevo Ejecutivo.
-
-- **Pedro Sánchez rechaza, en plena campaña electoral, el plan de cinco países europeos para abrir un centro de expulsión de migrantes en Ruanda.**
-  «A eso ya no le veo ni futuro ni humanidad, no es la solución», dijo el presidente del Gobierno en funciones sobre la propuesta de Alemania, Dinamarca, Grecia, Austria y los Países Bajos, que lo deja cada vez más aislado dentro de la Unión Europea en el debate migratorio.
+  Según el escrutinio de la noche electoral, el PP obtuvo unos 132 escaños y el PSOE quedó segundo con 116, cinco menos que en 2023. Vox habría logrado unos 52 diputados, lo que junto a los dos de UPN daría al bloque de la derecha unos 186 escaños, por encima de los 176 necesarios, lo que abriría la puerta a una investidura de Alberto Núñez Feijóo como presidente del Gobierno.
 
 ## Economía
 
 - **El FMI advierte que una corrección en los precios de la inteligencia artificial es uno de los tres principales riesgos para la estabilidad financiera mundial.**
   Su informe identificó catorce acuerdos circulares entre grandes tecnológicas y empresas de IA más frágiles, por unos 300.000 millones de dólares en acciones y 650.000 millones en deuda.
 
-- **Fitch advierte que las elecciones generales anticipadas en España del 29 de noviembre «ponen de manifiesto los desafíos políticos y fiscales» del país.**
-  La agencia prevé que la deuda pública caiga por debajo del 100 por ciento del PIB a fines de 2026 y llegue al 96,8 por ciento en 2028, pero advierte que esa trayectoria depende del crecimiento económico y la recaudación, además de la incertidumbre sobre posibles restricciones migratorias de un nuevo Gobierno.
+- **Wall Street arranca diciembre al alza, impulsada por las acciones de inteligencia artificial en la semana de la conferencia GTC de Nvidia en Washington.**
+  Las tecnológicas lideraron las subidas de los principales índices, aunque las preocupaciones por tasas de interés más altas limitaron las ganancias. Los mercados siguen de cerca las próximas señales de los bancos centrales antes del dato de inflación de noviembre en Estados Unidos, previsto para el 10 de diciembre.
 
 - **La inflación de Estados Unidos subió 0,4 por ciento en octubre, por encima del 0,3 por ciento que esperaba el mercado.**
   La oficina de estadísticas laborales atribuyó la suba sobre todo a los precios de la energía y los alimentos, y no pudo calcular la variación interanual porque el cierre de gobierno de 43 días en 2025 impidió recoger los precios de octubre de ese año.
@@ -42,8 +42,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
 ## Tecnología
 
-- **Nvidia reporta ingresos récord de 115.800 millones de dólares en su primer balance trimestral sin Jensen Huang y descarta su regreso como consejero delegado.**
-  Los ingresos crecieron 103 por ciento interanual, impulsados por los centros de datos, que representaron el 93 por ciento del total. La empresa proyectó ventas de 130.000 millones de dólares para el próximo trimestre, bajo el mando interino de la directora financiera, Colette Kress.
+- **Jensen Huang declara a puerta cerrada ante el Congreso de Estados Unidos sobre sus vínculos con una mujer sospechada de espiar para China.**
+  El ex consejero delegado de Nvidia compareció ante comités de la Cámara de Representantes y dijo que no creía haber compartido información confidencial de la empresa con Alice Huang ni que ella fuera una espía del gobierno chino. La comparecencia, en medio de la conferencia de desarrolladores de Nvidia en Washington, también abordó los controles de exportación de chips de inteligencia artificial a China.
 
 - **Italia multa a Meta con unos 887 millones de dólares por acceder sin consentimiento específico a fotos y videos de usuarios de Android.**
   La autoridad de protección de datos italiana le dio a la empresa 60 días para desactivar la función y pedir una autorización separada. Meta, con unos 20 millones de usuarios de Android afectados en Italia, dijo que recurrirá la sanción.
@@ -56,6 +56,11 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
 ## Fuentes
 
+- [El Debate (mundo, Sánchez dimite como líder del PSOE y abandona su escaño)](https://www.eldebate.com/espana/20261130/pedro-sanchez-dimite-como-lider-psoe-perder-elecciones-convoca-gestora_486734.html)
+- [El Español (mundo, Sánchez dimite y no recogerá su acta: gestora hasta el próximo congreso)](https://www.elespanol.com/espana/politica/20261130/pedro-sanchez-dimite-secretario-general-psoe-perder-elecciones/1003744477699_0.html)
+- [La Tercera (mundo, Sánchez dimite como secretario general del PSOE)](https://www.latercera.com/mundo/noticia/pedro-sanchez-dimite-como-secretario-general-del-psoe-y-el-partido-estara-dirigido-por-una-comision-gestora/)
+- [Articulo14 (mundo, Estonia blinda su frontera con Rusia ante el temor a una escalada de sabotajes)](https://www.articulo14.es/internacional/estonia-blinda-su-frontera-con-rusia-ante-el-temor-a-una-escalada-de-sabotajes-del-kremlin-20261130.html)
+- [La Nación (mundo, Estonia cierra su frontera con Rusia tras acusar a Moscú de sabotaje)](https://www.lanacion.com.ar/usa/estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots-nid01122026/)
 - [The Objective (mundo, resultados de las elecciones generales: escaños, votos y participación del 29-N)](https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/)
 - [elDiario.es (mundo, última hora de las elecciones generales 2026: Vox, Senado y mayoría)](https://eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html)
 - [Ministerio del Interior (mundo, dispositivo de escrutinio provisional de las elecciones del 29N)](https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/)
@@ -63,11 +68,10 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Democrata.es (mundo, tracking diario Sigma Dos para las elecciones del 29N)](https://www.democrata.es/demodata/tracking-diario-sigma-dos-elecciones-29n/)
 - [Al Jazeera (mundo, España aprueba reformas de vivienda tras la huelga general)](https://www.aljazeera.com/news/2026/11/12/spain-approves-housing-reforms-after-nationwide-strike-over-costs)
 - [Bolsamanía (mundo, el Congreso aprueba el decreto de medidas de vivienda)](https://www.bolsamania.com/noticias/economia/congreso-aprueba-decreto-medidas-vivienda-deja-caer-alquiler-indefinido--24146538.html)
-- [Euronews (mundo, Sánchez rechaza el plan de deportación de migrantes a Ruanda)](https://es.euronews.com/2026/11/17/pedro-sanchez-rechaza-plan-deportacion-inmigrantes-ruanda)
-- [RTP (mundo, Sánchez critica el plan europeo de deportar migrantes a Ruanda)](https://www.rtp.pt/noticias/mundo/nao-e-a-solucao-sanchez-critica-plano-europeu-de-deportar-migrantes-para-o-ruanda_n1779632)
+- [Democrata.es (mundo, promedio de encuestas para las elecciones generales)](https://www.democrata.es/encuestas/elecciones-generales/promedio-encuestas-elecciones-generales-adelanto-electoral-2026/)
 - [Pasquale Pillitteri (economía, FMI y riesgo de burbuja de IA)](https://pasqualepillitteri.it/es/news/24794/burbuja-ia-fmi-avisa-650000-millones-deuda-nasdaq-cae)
-- [Le Grand Continent (economía, venta masiva en Wall Street)](https://legrandcontinent.eu/es/?p=117674)
-- [Articulo14 (economía, agencias de rating alertan del riesgo de bloqueo político)](https://www.articulo14.es/economia/las-agencias-de-rating-alertan-del-riesgo-de-bloqueo-politico-y-freno-a-la-inmigracion-tras-las-elecciones-20261115.html)
+- [La República (economía, Wall Street sube impulsada por acciones de inteligencia artificial)](https://www.larepublica.co/finanzas/wall-street-sube-impulsada-por-las-acciones-de-inteligencia-artificial-4535337)
+- [El Nuevo Día (economía, Nvidia celebra su conferencia mientras Huang comparece ante el Congreso)](https://www.elnuevodia.com/noticias/estados-unidos/notas/nvidia-celebra-esta-semana-su-gran-conferencia-mientras-huang-comparece-ante-el-congreso/)
 - [Emol (economía, IPC de octubre en Estados Unidos)](https://www.emol.com/noticias/Economia/2026/11/10/1216665/eeuu-ipc-inflacion-tasas-fed.html)
 - [Telemundo51 (política, la Cámara rechaza el juicio político a Hegseth)](https://www.telemundo51.com/noticias/eeuu/camara-representantes-rechaza-juicio-politico-pete-hegseth/2847094/)
 - [Voz.us (política, la Cámara frena el intento de Massie)](https://voz.us/es/politica/261111/1000479/la-camara-frena-el-intento-de-thomas-massie-de-destituir-a-hegseth-por-la-guerra-de-iran-y.html)
@@ -77,6 +81,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Al Jazeera (política, demócratas ganan el Senado)](https://aljazeera.com/news/2026/11/4/democratic-party-flips-us-senate-in-2026-midterm-elections)
 - [Observador.cr (política, demócratas toman el control total del Congreso)](https://observador.cr/los-democratas-toman-el-control-total-del-congreso-de-ee-uu-muchos-republicanos-culpan-a-trump-por-la-derrota/)
 - [CalMatters (política, Newsom conmuta las condenas a muerte)](https://calmatters.org/justice/2026/11/gavin-newsom-death-penalty-commutation/)
+- [La República (tecnología, Huang defiende no haber divulgado secretos de Nvidia)](https://www.larepublica.co/globoeconomia/huang-defiende-no-haber-divulgado-secretos-de-nvidia-y-rol-de-ia-en-ee-uu-4538037)
+- [Tiempo (tecnología, Jensen Huang declara ante el Congreso sobre Alice Huang)](https://www.tiempo.com.mx/internacional/congreso-eu-ceo-jensen-huang-declarar-secretos-nvidia-alice-huang/)
 - [Forbes Argentina (tecnología, Anthropic debuta en el Nasdaq)](https://www.forbesargentina.com/money/anthropic-debuta-nasdaq-us-81340-millones-crecimiento-costos-control-examen-n102906)
 - [InvestingLive (tecnología, precio de la OPI de Anthropic en 83 dólares)](https://investinglive.com/es/acciones/anthropic-confirma-un-precio-de-opi-de-83-para-980-millones-de-acciones-en-una-operacion-de-81-mil-millones/)
 - [El Nuevo Día / AP (tecnología, Italia multa a Meta por el acceso a fotos de Android)](https://www.elnuevodia.com/noticias/mundo/notas/italia-impone-multa-de-887-millones-a-meta-por-usar-fotos-y-videos-de-android-en-facebook/)
