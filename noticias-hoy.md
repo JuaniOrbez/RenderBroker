@@ -1,8 +1,8 @@
-# Frecuencia Diaria — viernes 4 de diciembre de 2026
+# Frecuencia Diaria — sábado 5 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Mundo se actualiza con la dimisión de Pedro Sánchez como líder del PSOE y el cierre de la frontera de Estonia con Rusia. Economía y Tecnología se actualizan con el repunte de Wall Street y la comparecencia de Jensen Huang ante el Congreso de EE. UU. Política no tuvo cobertura nueva verificable hoy, así que mantiene el contenido de la última edición confirmada.*
+*Nota: No hubo cobertura nueva verificable hoy en ninguna de las cuatro categorías, así que esta edición mantiene el contenido de la última edición confirmada.*
 
 ## Mundo
 
