@@ -1,19 +1,19 @@
-# Frecuencia Diaria — sábado 5 de diciembre de 2026
+# Frecuencia Diaria — domingo 6 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: No hubo cobertura nueva verificable hoy en ninguna de las cuatro categorías, así que esta edición mantiene el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con la gestora del PSOE que dirigirá Francina Armengol y con la petición de la Guardia Civil de investigar a Pedro Sánchez por el caso de las «cloacas del PSOE». Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
-- **Pedro Sánchez dimite como secretario general del PSOE y anuncia que no recogerá su acta de diputado tras la derrota electoral del 29 de noviembre.**
-  Sánchez presentó su renuncia en la Ejecutiva Federal del partido, que caerá a 116 diputados, y también dejó la presidencia de la Internacional Socialista. Una comisión gestora dirigirá el PSOE hasta que se celebre un congreso tras las próximas elecciones autonómicas y municipales, mientras Sánchez sigue como presidente del Gobierno en funciones hasta la investidura de Alberto Núñez Feijóo.
+- **Francina Armengol asumirá la dirección de una gestora de 22 miembros que pilotará al PSOE tras la dimisión de Pedro Sánchez.**
+  Rebeca Torró, secretaria de Organización en funciones, será la coordinadora de la dirección interina, formada por 12 mujeres y 10 hombres, que debía ratificar este sábado el Comité Federal del partido. De esta gestora saldrán la posición del PSOE en la investidura de Alberto Núñez Feijóo y la fecha del congreso que elija a un nuevo secretario general.
+
+- **La Guardia Civil pide investigar a Pedro Sánchez por su presunta vinculación con la trama de las «cloacas del PSOE».**
+  Un informe de la Unidad Central Operativa remitido a la Audiencia Nacional sostiene que Sánchez tuvo un papel relevante en la organización, canalizado sobre todo a través de Santos Cerdán, y que las siglas «P.S.» de las libretas de Leire Díez le corresponderían. Como el presidente está aforado, la decisión de abrir una causa queda en manos de la Fiscalía Anticorrupción y, eventualmente, del Tribunal Supremo; juristas como Baltasar Garzón cuestionan la solidez jurídica del informe, y Sánchez dice afrontar la situación con tranquilidad.
 
 - **Estonia cierra su frontera terrestre con Rusia durante al menos seis meses tras acusar a Moscú de ordenar un intento de sabotaje.**
   Los servicios de seguridad estonios atribuyen al GRU, la inteligencia militar rusa, un intento fallido de ataque incendiario contra una empresa de tecnología de defensa. Rusia niega las acusaciones y habla de «rusofobia», mientras aliados de la OTAN como Polonia advierten que no se pueden descartar nuevas provocaciones rusas contra la alianza.
-
-- **El PP gana las elecciones generales en España con alrededor del 32,5 por ciento de los votos, y junto con Vox y UPN sumaría mayoría absoluta.**
-  Según el escrutinio de la noche electoral, el PP obtuvo unos 132 escaños y el PSOE quedó segundo con 116, cinco menos que en 2023. Vox habría logrado unos 52 diputados, lo que junto a los dos de UPN daría al bloque de la derecha unos 186 escaños, por encima de los 176 necesarios, lo que abriría la puerta a una investidura de Alberto Núñez Feijóo como presidente del Gobierno.
 
 ## Economía
 
@@ -56,9 +56,10 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
 ## Fuentes
 
-- [El Debate (mundo, Sánchez dimite como líder del PSOE y abandona su escaño)](https://www.eldebate.com/espana/20261130/pedro-sanchez-dimite-como-lider-psoe-perder-elecciones-convoca-gestora_486734.html)
-- [El Español (mundo, Sánchez dimite y no recogerá su acta: gestora hasta el próximo congreso)](https://www.elespanol.com/espana/politica/20261130/pedro-sanchez-dimite-secretario-general-psoe-perder-elecciones/1003744477699_0.html)
-- [La Tercera (mundo, Sánchez dimite como secretario general del PSOE)](https://www.latercera.com/mundo/noticia/pedro-sanchez-dimite-como-secretario-general-del-psoe-y-el-partido-estara-dirigido-por-una-comision-gestora/)
+- [que.es (mundo, Armengol dirigirá la gestora del PSOE: 22 miembros y congreso tras la dimisión de Sánchez)](https://www.que.es/2026/12/04/gestora-psoe-armengol/)
+- [Diari de Tarragona (mundo, la gestora del PSOE estará formada por 12 mujeres y 10 hombres, liderazgo de Armengol y Torró)](https://www.diaridetarragona.com/espana/277413/gestora-psoe-estara-formada-12-mujeres-10-hombres-liderazgo-armengol-torro.html)
+- [El Debate (mundo, la UCO pide investigar a Sánchez por su relación con la trama de las cloacas del PSOE)](https://www.eldebate.com/espana/20261202/uco-pide-investigar-sanchez-relacion-trama-cloacas-psoe_487792.html)
+- [Vozpópuli (mundo, la UCO pide investigar la relación de Pedro Sánchez con las cloacas del PSOE)](https://www.vozpopuli.com/tribunales/la-uco-pide-investigar-la-relacion-de-pedro-sanchez-con-las-cloacas-del-psoe.html)
 - [Articulo14 (mundo, Estonia blinda su frontera con Rusia ante el temor a una escalada de sabotajes)](https://www.articulo14.es/internacional/estonia-blinda-su-frontera-con-rusia-ante-el-temor-a-una-escalada-de-sabotajes-del-kremlin-20261130.html)
 - [La Nación (mundo, Estonia cierra su frontera con Rusia tras acusar a Moscú de sabotaje)](https://www.lanacion.com.ar/usa/estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots-nid01122026/)
 - [The Objective (mundo, resultados de las elecciones generales: escaños, votos y participación del 29-N)](https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/)
