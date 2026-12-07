@@ -1,8 +1,8 @@
-# Frecuencia Diaria — domingo 6 de diciembre de 2026
+# Frecuencia Diaria — lunes 7 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Mundo se actualiza con la gestora del PSOE que dirigirá Francina Armengol y con la petición de la Guardia Civil de investigar a Pedro Sánchez por el caso de las «cloacas del PSOE». Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Tecnología se actualiza con el desplome de bitcoin a su nivel más bajo en dos años por temores sobre avances de la inteligencia artificial contra la criptografía. Mundo, Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
@@ -48,8 +48,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Italia multa a Meta con unos 887 millones de dólares por acceder sin consentimiento específico a fotos y videos de usuarios de Android.**
   La autoridad de protección de datos italiana le dio a la empresa 60 días para desactivar la función y pedir una autorización separada. Meta, con unos 20 millones de usuarios de Android afectados en Italia, dijo que recurrirá la sanción.
 
-- **Coinbase obtiene la aprobación final de un regulador bancario de Estados Unidos para operar como banco fiduciario nacional.**
-  La licencia de la Oficina del Contralor de la Moneda no le permite captar depósitos minoristas, prestar ni emitir monedas estables. Circle y Ripple ya habían logrado aprobaciones similares este año, en medio de una demanda de banqueros comunitarios contra el regulador por estas licencias.
+- **Bitcoin se desploma a su nivel más bajo en dos años, por debajo de los 51.000 dólares, ante el temor a que la inteligencia artificial pueda quebrar su cifrado.**
+  La moneda llegó a caer más de 14 por ciento en el día antes de recuperar terreno hasta cerca de los 54.500 dólares. El desplome se atribuye a una alerta de la agencia de seguridad NSA sobre avances teóricos de la IA para vulnerar la criptografía, a una investigación vinculada a Anthropic sobre el tema y a flujos débiles hacia los fondos cotizados de bitcoin, en un clima de miedo extremo entre los inversores.
 
 - **Anthropic debuta en el Nasdaq con una de las mayores salidas a bolsa de la historia, valorada en alrededor de un billón de dólares.**
   La empresa de inteligencia artificial, creadora de Claude, fijó el precio de su oferta pública inicial en 83 dólares por acción, para unos 980 millones de acciones. La cifra quedó muy por debajo de los 2 billones de dólares de valoración que se habían especulado meses atrás.
@@ -87,7 +87,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Forbes Argentina (tecnología, Anthropic debuta en el Nasdaq)](https://www.forbesargentina.com/money/anthropic-debuta-nasdaq-us-81340-millones-crecimiento-costos-control-examen-n102906)
 - [InvestingLive (tecnología, precio de la OPI de Anthropic en 83 dólares)](https://investinglive.com/es/acciones/anthropic-confirma-un-precio-de-opi-de-83-para-980-millones-de-acciones-en-una-operacion-de-81-mil-millones/)
 - [El Nuevo Día / AP (tecnología, Italia multa a Meta por el acceso a fotos de Android)](https://www.elnuevodia.com/noticias/mundo/notas/italia-impone-multa-de-887-millones-a-meta-por-usar-fotos-y-videos-de-android-en-facebook/)
-- [American Banker (tecnología, Coinbase obtiene la aprobación final de la OCC)](https://www.americanbanker.com/news/coinbase-gets-final-occ-charter-approval)
+- [ABC Economía (tecnología, bitcoin se desploma a su nivel más bajo en dos años por temores sobre avances de la IA)](https://abceconomia.co/2026/12/03/bitcoin-se-desploma-hasta-su-nivel-mas-bajo-en-dos-anos-por-temores-sobre-avances-de-la-ia/)
+- [KuCoin (tecnología, BTC cae a su mínimo de dos años en medio del pánico post-cuántico)](https://www.kucoin.com/news/flash/btc-plummets-to-two-year-low-amid-post-quantum-panic-and-weak-fundamentals)
 
 ---
 *Generado automáticamente. Este archivo se sobrescribe cada día con las noticias nuevas — siempre contiene la edición más reciente.*
