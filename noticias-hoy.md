@@ -1,13 +1,13 @@
-# Frecuencia Diaria — lunes 7 de diciembre de 2026
+# Frecuencia Diaria — martes 8 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Tecnología se actualiza con el desplome de bitcoin a su nivel más bajo en dos años por temores sobre avances de la inteligencia artificial contra la criptografía. Mundo, Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con la confirmación de que Francina Armengol liderará la gestora del PSOE. Tecnología se actualiza con el precio de bitcoin, que profundizó su caída hasta los 47.000 dólares. Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
-- **Francina Armengol asumirá la dirección de una gestora de 22 miembros que pilotará al PSOE tras la dimisión de Pedro Sánchez.**
-  Rebeca Torró, secretaria de Organización en funciones, será la coordinadora de la dirección interina, formada por 12 mujeres y 10 hombres, que debía ratificar este sábado el Comité Federal del partido. De esta gestora saldrán la posición del PSOE en la investidura de Alberto Núñez Feijóo y la fecha del congreso que elija a un nuevo secretario general.
+- **El Comité Federal del PSOE respalda por unanimidad a Francina Armengol al frente de la gestora que sucede a Pedro Sánchez.**
+  Armengol, hasta ahora presidenta del Congreso, se convierte en la primera mujer en liderar al PSOE en sus 147 años de historia, con Rebeca Torró como coordinadora de la dirección interina de 22 miembros. El Comité Federal no fijó fecha para el congreso extraordinario que elegirá a un nuevo secretario general, y la gestora celebró su primera reunión el miércoles.
 
 - **La Guardia Civil pide investigar a Pedro Sánchez por su presunta vinculación con la trama de las «cloacas del PSOE».**
   Un informe de la Unidad Central Operativa remitido a la Audiencia Nacional sostiene que Sánchez tuvo un papel relevante en la organización, canalizado sobre todo a través de Santos Cerdán, y que las siglas «P.S.» de las libretas de Leire Díez le corresponderían. Como el presidente está aforado, la decisión de abrir una causa queda en manos de la Fiscalía Anticorrupción y, eventualmente, del Tribunal Supremo; juristas como Baltasar Garzón cuestionan la solidez jurídica del informe, y Sánchez dice afrontar la situación con tranquilidad.
@@ -48,16 +48,16 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Italia multa a Meta con unos 887 millones de dólares por acceder sin consentimiento específico a fotos y videos de usuarios de Android.**
   La autoridad de protección de datos italiana le dio a la empresa 60 días para desactivar la función y pedir una autorización separada. Meta, con unos 20 millones de usuarios de Android afectados en Italia, dijo que recurrirá la sanción.
 
-- **Bitcoin se desploma a su nivel más bajo en dos años, por debajo de los 51.000 dólares, ante el temor a que la inteligencia artificial pueda quebrar su cifrado.**
-  La moneda llegó a caer más de 14 por ciento en el día antes de recuperar terreno hasta cerca de los 54.500 dólares. El desplome se atribuye a una alerta de la agencia de seguridad NSA sobre avances teóricos de la IA para vulnerar la criptografía, a una investigación vinculada a Anthropic sobre el tema y a flujos débiles hacia los fondos cotizados de bitcoin, en un clima de miedo extremo entre los inversores.
+- **Bitcoin profundiza su desplome y cotiza en torno a los 47.000 dólares, con señales técnicas de sobreventa.**
+  La moneda acumula una caída de alrededor del 47 por ciento desde octubre y cotiza por debajo de sus principales promedios móviles, con un índice de fuerza relativa que sugiere sobreventa extrema. El desplome, que arrancó a comienzos de diciembre por el temor a que la inteligencia artificial pueda vulnerar la criptografía, se agravó con salidas sostenidas de los fondos cotizados de bitcoin.
 
 - **Anthropic debuta en el Nasdaq con una de las mayores salidas a bolsa de la historia, valorada en alrededor de un billón de dólares.**
   La empresa de inteligencia artificial, creadora de Claude, fijó el precio de su oferta pública inicial en 83 dólares por acción, para unos 980 millones de acciones. La cifra quedó muy por debajo de los 2 billones de dólares de valoración que se habían especulado meses atrás.
 
 ## Fuentes
 
-- [que.es (mundo, Armengol dirigirá la gestora del PSOE: 22 miembros y congreso tras la dimisión de Sánchez)](https://www.que.es/2026/12/04/gestora-psoe-armengol/)
-- [Diari de Tarragona (mundo, la gestora del PSOE estará formada por 12 mujeres y 10 hombres, liderazgo de Armengol y Torró)](https://www.diaridetarragona.com/espana/277413/gestora-psoe-estara-formada-12-mujeres-10-hombres-liderazgo-armengol-torro.html)
+- [Diari de Tarragona (mundo, Armengol elegida por unanimidad para dirigir la gestora del PSOE, «muro de contención»)](https://www.diaridetarragona.com/espana/277486/armengol-elegida-unanimidad-dirigir-gestora-psoe-muro-contencion.html)
+- [Ara.cat (mundo, Armengol, nueva líder de la gestora del PSOE: «Seremos un muro de contención» frente al PP y Vox)](https://es.ara.cat/politica/armengol-nueva-lider-gestora-psoe-seremos-muro-contencion-pp-vox_1_5934311.html)
 - [El Debate (mundo, la UCO pide investigar a Sánchez por su relación con la trama de las cloacas del PSOE)](https://www.eldebate.com/espana/20261202/uco-pide-investigar-sanchez-relacion-trama-cloacas-psoe_487792.html)
 - [Vozpópuli (mundo, la UCO pide investigar la relación de Pedro Sánchez con las cloacas del PSOE)](https://www.vozpopuli.com/tribunales/la-uco-pide-investigar-la-relacion-de-pedro-sanchez-con-las-cloacas-del-psoe.html)
 - [Articulo14 (mundo, Estonia blinda su frontera con Rusia ante el temor a una escalada de sabotajes)](https://www.articulo14.es/internacional/estonia-blinda-su-frontera-con-rusia-ante-el-temor-a-una-escalada-de-sabotajes-del-kremlin-20261130.html)
@@ -87,8 +87,9 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Forbes Argentina (tecnología, Anthropic debuta en el Nasdaq)](https://www.forbesargentina.com/money/anthropic-debuta-nasdaq-us-81340-millones-crecimiento-costos-control-examen-n102906)
 - [InvestingLive (tecnología, precio de la OPI de Anthropic en 83 dólares)](https://investinglive.com/es/acciones/anthropic-confirma-un-precio-de-opi-de-83-para-980-millones-de-acciones-en-una-operacion-de-81-mil-millones/)
 - [El Nuevo Día / AP (tecnología, Italia multa a Meta por el acceso a fotos de Android)](https://www.elnuevodia.com/noticias/mundo/notas/italia-impone-multa-de-887-millones-a-meta-por-usar-fotos-y-videos-de-android-en-facebook/)
-- [ABC Economía (tecnología, bitcoin se desploma a su nivel más bajo en dos años por temores sobre avances de la IA)](https://abceconomia.co/2026/12/03/bitcoin-se-desploma-hasta-su-nivel-mas-bajo-en-dos-anos-por-temores-sobre-avances-de-la-ia/)
-- [KuCoin (tecnología, BTC cae a su mínimo de dos años en medio del pánico post-cuántico)](https://www.kucoin.com/news/flash/btc-plummets-to-two-year-low-amid-post-quantum-panic-and-weak-fundamentals)
+- [La Nación (tecnología, precio del bitcoin hoy: actualización en tiempo real al 7 de diciembre)](https://www.lanacion.com.ar/economia/IA/precio-del-bitcoin-hoy-actualizacion-en-tiempo-real-al-7-de-diciembre-nid07122026/)
+- [DiarioBitcoin (tecnología, Bitcoin el 8 de diciembre de 2026: precio bajo presión y señales de sobreventa)](https://www.diariobitcoin.com/analisis/bitcoin-btc-el-8-de-diciembre-de-2026-precio-bajo-presion-y-senales-de-sobreventa/)
+- [Democrata.es (tecnología, por qué el bitcoin se ha desplomado un 47% desde octubre)](https://www.democrata.es/economia/precio-bitcoin-hoy-desplome-diciembre/amp/)
 
 ---
 *Generado automáticamente. Este archivo se sobrescribe cada día con las noticias nuevas — siempre contiene la edición más reciente.*
