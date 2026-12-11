@@ -1,13 +1,13 @@
-# Frecuencia Diaria — miércoles 9 de diciembre de 2026
+# Frecuencia Diaria — viernes 11 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Mundo se actualiza con el anuncio de Gadi Eisenkot de que formó un nuevo gobierno en Israel que dejaría a Netanyahu en la oposición. Economía se actualiza con la caída de las bolsas mundiales en la víspera de la decisión de la Reserva Federal. Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con el triunfo de Gadi Eisenkot en la votación de confianza de la Knéset, que lo convierte en primer ministro de Israel. Economía se actualiza con la suba de tasas de la Reserva Federal. Tecnología se actualiza con la recuperación del precio de bitcoin por encima de los 50.000 dólares. Política no tuvo cobertura nueva verificable hoy, así que mantiene el contenido de la última edición confirmada.*
 
 ## Mundo
 
-- **Gadi Eisenkot anuncia que formó un nuevo gobierno en Israel que dejaría a Benjamín Netanyahu en la oposición.**
-  Eisenkot comunicó al presidente Isaac Herzog que logró formar un Ejecutivo de emergencia con partidos del «bloque del cambio», y la Knéset debía votar la confianza en los próximos días. Su bloque necesita abstenciones o apoyos adicionales, posiblemente de partidos árabes, para superar a Netanyahu, quien prometió seguir peleando y acusó a sus rivales de depender de socios que respaldan el terrorismo.
+- **Gadi Eisenkot gana el voto de confianza en la Knéset y se convierte en el nuevo primer ministro de Israel, con Netanyahu en la oposición.**
+  La votación, celebrada el jueves, terminó 58 a favor y 50 en contra, con el respaldo explícito del partido árabe Raam, la abstención de la Lista Árabe Conjunta y un acuerdo con los ultraortodoxos de Judaísmo Unido de la Torá. El nuevo Gobierno queda a tres escaños de la mayoría absoluta de la Knéset, mientras Netanyahu, que habló 35 minutos pese a tener 20 asignados, pasa a liderar la oposición.
 
 - **El Comité Federal del PSOE respalda por unanimidad a Francina Armengol al frente de la gestora que sucede a Pedro Sánchez.**
   Armengol, hasta ahora presidenta del Congreso, se convierte en la primera mujer en liderar al PSOE en sus 147 años de historia, con Rebeca Torró como coordinadora de la dirección interina de 22 miembros. El Comité Federal no fijó fecha para el congreso extraordinario que elegirá a un nuevo secretario general.
@@ -20,8 +20,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **El FMI advierte que una corrección en los precios de la inteligencia artificial es uno de los tres principales riesgos para la estabilidad financiera mundial.**
   Su informe identificó catorce acuerdos circulares entre grandes tecnológicas y empresas de IA más frágiles, por unos 300.000 millones de dólares en acciones y 650.000 millones en deuda.
 
-- **Las bolsas mundiales caen cerca de un 9 por ciento desde noviembre por el escepticismo sobre el alto gasto en inteligencia artificial, en la víspera de la decisión de la Reserva Federal.**
-  La presión sobre las acciones tecnológicas se intensificó en los últimos días, mientras los inversores esperaban el anuncio de la Fed sobre las tasas de interés, previsto para este miércoles. El mercado también sigue de cerca el dato de inflación de noviembre en Estados Unidos, previsto para el 10 de diciembre.
+- **La Reserva Federal sube su tasa de interés 25 puntos básicos, al rango de 4 a 4,25 por ciento, pese a las presiones de Trump por un recorte «gigante».**
+  La decisión, aprobada por unanimidad en la última reunión de política monetaria del año, revirtió la pausa de octubre y fue la segunda suba de 2026. Los responsables de la Fed proyectan que la tasa oficial podría subir al menos otro medio punto en 2027 antes de empezar a bajar en 2028, con la inflación todavía por encima del objetivo del 2 por ciento desde hace más de cinco años.
 
 - **La inflación de Estados Unidos subió 0,4 por ciento en octubre, por encima del 0,3 por ciento que esperaba el mercado.**
   La oficina de estadísticas laborales atribuyó la suba sobre todo a los precios de la energía y los alimentos, y no pudo calcular la variación interanual porque el cierre de gobierno de 43 días en 2025 impidió recoger los precios de octubre de ese año.
@@ -45,8 +45,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Jensen Huang declara a puerta cerrada ante el Congreso de Estados Unidos sobre sus vínculos con una mujer sospechada de espiar para China.**
   El ex consejero delegado de Nvidia compareció ante comités de la Cámara de Representantes y dijo que no creía haber compartido información confidencial de la empresa con Alice Huang ni que ella fuera una espía del gobierno chino. La comparecencia, en medio de la conferencia de desarrolladores de Nvidia en Washington, también abordó los controles de exportación de chips de inteligencia artificial a China.
 
-- **Bitcoin profundiza su desplome y cotiza en torno a los 47.000 dólares, con señales técnicas de sobreventa.**
-  La moneda acumula una caída de alrededor del 47 por ciento desde octubre y cotiza por debajo de sus principales promedios móviles, con un índice de fuerza relativa que sugiere sobreventa extrema. El desplome, que arrancó a comienzos de diciembre por el temor a que la inteligencia artificial pueda vulnerar la criptografía, se agravó con salidas sostenidas de los fondos cotizados de bitcoin.
+- **Bitcoin se recupera de la ola de ventas de diciembre y vuelve a cotizar por encima de los 50.000 dólares.**
+  La moneda subió cerca de un 8 por ciento en un día hasta unos 50.900 dólares, según Binance, tras el desplome de comienzos de mes motivado por el temor a que la inteligencia artificial pueda vulnerar la criptografía. Analistas advierten que el rebote sigue siendo frágil mientras continúen las salidas de los fondos cotizados de bitcoin.
 
 - **Italia multa a Meta con unos 887 millones de dólares por acceder sin consentimiento específico a fotos y videos de usuarios de Android.**
   La autoridad de protección de datos italiana le dio a la empresa 60 días para desactivar la función y pedir una autorización separada. Meta, con unos 20 millones de usuarios de Android afectados en Italia, dijo que recurrirá la sanción.
@@ -56,14 +56,16 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
 ## Fuentes
 
-- [elDiario (mundo, Gadi Eisenkot logra formar gobierno en Israel y Netanyahu pasa a la oposición)](https://eldiario.com/2026/12/06/eisenkot-gobierno-israel/)
-- [Emol (mundo, Eisenkot comunica que formó Gobierno y abre camino a una investidura sin Netanyahu)](https://www.emol.com/noticias/Internacional/2026/12/06/1219241/eisenkot-gobierno-netanyahu-israel.html)
-- [Axios (mundo, Israel's Eisenkot says he's formed a government, vote expected this week)](https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu)
+- [La7 (mundo, Gadi Eisenkot gana el voto de confianza en el Parlamento y se convierte en nuevo primer ministro de Israel)](https://www.la7tv.es/informativos/internacional/gadi-eisenkot-gana-voto-confianza-parlamento-convierte-nuevo-primer-ministro-israel/20261211075351076857.html)
+- [Euronews (mundo, última hora: Eisenkot acaba con Netanyahu y se convierte en el nuevo primer ministro de Israel)](https://es.euronews.com/2026/12/10/eisenkot-presenta-nuevo-gobierno-tensa-sesion-kneset-marcada-ataques-netanyahu)
+- [Atlántico (mundo, Eisenkot desbanca a Netanyahu y se convierte en el nuevo primer ministro de Israel)](https://www.atlantico.net/mundo/eisenkot-desbanca-netanyahu-convierte-nuevo-primer-ministro-israel_1_20261211-4527688.html)
 - [Diari de Tarragona (mundo, Armengol elegida por unanimidad para dirigir la gestora del PSOE, «muro de contención»)](https://www.diaridetarragona.com/espana/277486/armengol-elegida-unanimidad-dirigir-gestora-psoe-muro-contencion.html)
 - [Ara.cat (mundo, Armengol, nueva líder de la gestora del PSOE: «Seremos un muro de contención» frente al PP y Vox)](https://es.ara.cat/politica/armengol-nueva-lider-gestora-psoe-seremos-muro-contencion-pp-vox_1_5934311.html)
 - [El Debate (mundo, la UCO pide investigar a Sánchez por su relación con la trama de las cloacas del PSOE)](https://www.eldebate.com/espana/20261202/uco-pide-investigar-sanchez-relacion-trama-cloacas-psoe_487792.html)
 - [Vozpópuli (mundo, la UCO pide investigar la relación de Pedro Sánchez con las cloacas del PSOE)](https://www.vozpopuli.com/tribunales/la-uco-pide-investigar-la-relacion-de-pedro-sanchez-con-las-cloacas-del-psoe.html)
-- [Articulo14 (mundo, Estonia blinda su frontera con Rusia ante el temor a una escalada de sabotajes)](https://www.articulo14.es/internacional/estonia-blinda-su-frontera-con-rusia-ante-el-temor-a-una-escalada-de-sabotajes-del-kremlin-20261130.html)
+- [El Debate (mundo, Sánchez dimite como líder del PSOE y abandona su escaño)](https://www.eldebate.com/espana/20261130/pedro-sanchez-dimite-como-lider-psoe-perder-elecciones-convoca-gestora_486734.html)
+- [El Español (mundo, Sánchez dimite y no recogerá su acta: gestora hasta el próximo congreso)](https://www.elespanol.com/espana/politica/20261130/pedro-sanchez-dimite-secretario-general-psoe-perder-elecciones/1003744477699_0.html)
+- [La Tercera (mundo, Sánchez dimite como secretario general del PSOE)](https://www.latercera.com/mundo/noticia/pedro-sanchez-dimite-como-secretario-general-del-psoe-y-el-partido-estara-dirigido-por-una-comision-gestora/)
 - [The Objective (mundo, resultados de las elecciones generales: escaños, votos y participación del 29-N)](https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/)
 - [elDiario.es (mundo, última hora de las elecciones generales 2026: Vox, Senado y mayoría)](https://eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html)
 - [Ministerio del Interior (mundo, dispositivo de escrutinio provisional de las elecciones del 29N)](https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/)
@@ -73,21 +75,18 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Bolsamanía (mundo, el Congreso aprueba el decreto de medidas de vivienda)](https://www.bolsamania.com/noticias/economia/congreso-aprueba-decreto-medidas-vivienda-deja-caer-alquiler-indefinido--24146538.html)
 - [Democrata.es (mundo, promedio de encuestas para las elecciones generales)](https://www.democrata.es/encuestas/elecciones-generales/promedio-encuestas-elecciones-generales-adelanto-electoral-2026/)
 - [Pasquale Pillitteri (economía, FMI y riesgo de burbuja de IA)](https://pasqualepillitteri.it/es/news/24794/burbuja-ia-fmi-avisa-650000-millones-deuda-nasdaq-cae)
-- [La República (economía, bolsas caen ante presión tecnológica y expectativa por decisión de la Fed)](https://www.larepublica.co/finanzas/bolsas-caen-ante-presion-tecnologica-y-expectativa-por-decision-de-la-fed-4542423)
+- [La República (economía, la Fed ajusta la tasa de interés en 25 pbs y cerrará 2026 en el rango 4-4,25%)](https://www.larepublica.co/globoeconomia/fed-ajusta-la-tasa-de-interes-en-25-pbs-y-cerrara-2026-en-rango-4-4-25-4543383)
+- [Forbes Argentina (economía, la Fed desafió a Trump y volvió a subir la tasa de interés, al rango 4-4,25%)](https://www.forbesargentina.com/money/la-fed-desafio-trump-volvio-subir-tasa-interes-llevo-rango-4-425-n104273)
 - [Emol (economía, IPC de octubre en Estados Unidos)](https://www.emol.com/noticias/Economia/2026/11/10/1216665/eeuu-ipc-inflacion-tasas-fed.html)
 - [Telemundo51 (política, la Cámara rechaza el juicio político a Hegseth)](https://www.telemundo51.com/noticias/eeuu/camara-representantes-rechaza-juicio-politico-pete-hegseth/2847094/)
 - [Voz.us (política, la Cámara frena el intento de Massie)](https://voz.us/es/politica/261111/1000479/la-camara-frena-el-intento-de-thomas-massie-de-destituir-a-hegseth-por-la-guerra-de-iran-y.html)
 - [Univision / AP (política, Trump reemplaza a Wiles con Miller)](https://www.univision.com/noticias/politica/donald-trump-reemplaza-a-susie-wiles-con-stephen-miller-como-jefe-de-gabinete-de-la-casa-blanca-tras-la-derrota-del-partido-republicano)
 - [Emol (política, Trump tiene nuevo jefe de gabinete)](https://www.emol.com/noticias/Internacional/2026/11/06/1216380/trump-nuevo-jefe-gabinete-miller.html)
 - [Telemundo / AP (política, demócratas arrebatan el Senado a los republicanos)](https://www.telemundo.com/noticias/noticias-telemundo/elecciones-estados-unidos-2026/los-democratas-arrebatan-el-senado-a-los-republicanos-y-sacuden-el-pod-rcna607372)
-- [Al Jazeera (política, demócratas ganan el Senado)](https://aljazeera.com/news/2026/11/4/democratic-party-flips-us-senate-in-2026-midterm-elections)
-- [Observador.cr (política, demócratas toman el control total del Congreso)](https://observador.cr/los-democratas-toman-el-control-total-del-congreso-de-ee-uu-muchos-republicanos-culpan-a-trump-por-la-derrota/)
-- [CalMatters (política, Newsom conmuta las condenas a muerte)](https://calmatters.org/justice/2026/11/gavin-newsom-death-penalty-commutation/)
+- [La República (tecnología, bitcoin se recupera de ola de ventas y se cotiza por encima de US$ 50.000)](https://larepublica.co/globoeconomia/bitcoin-se-recupera-de-ola-de-ventas-y-se-cotiza-por-encima-de-us-50-000-4543324)
+- [iProUP (tecnología, cuánto vale bitcoin hoy 9 de diciembre de 2026)](https://www.iproup.com/economia-digital/73835-cuanto-vale-bitcoin-hoy-9-de-diciembre-de-2026)
 - [La República (tecnología, Huang defiende no haber divulgado secretos de Nvidia)](https://www.larepublica.co/globoeconomia/huang-defiende-no-haber-divulgado-secretos-de-nvidia-y-rol-de-ia-en-ee-uu-4538037)
 - [Tiempo (tecnología, Jensen Huang declara ante el Congreso sobre Alice Huang)](https://www.tiempo.com.mx/internacional/congreso-eu-ceo-jensen-huang-declarar-secretos-nvidia-alice-huang/)
-- [La Nación (tecnología, precio del bitcoin hoy: actualización en tiempo real al 7 de diciembre)](https://www.lanacion.com.ar/economia/IA/precio-del-bitcoin-hoy-actualizacion-en-tiempo-real-al-7-de-diciembre-nid07122026/)
-- [DiarioBitcoin (tecnología, Bitcoin el 8 de diciembre de 2026: precio bajo presión y señales de sobreventa)](https://www.diariobitcoin.com/analisis/bitcoin-btc-el-8-de-diciembre-de-2026-precio-bajo-presion-y-senales-de-sobreventa/)
-- [Democrata.es (tecnología, por qué el bitcoin se ha desplomado un 47% desde octubre)](https://www.democrata.es/economia/precio-bitcoin-hoy-desplome-diciembre/amp/)
 - [Forbes Argentina (tecnología, Anthropic debuta en el Nasdaq)](https://www.forbesargentina.com/money/anthropic-debuta-nasdaq-us-81340-millones-crecimiento-costos-control-examen-n102906)
 - [InvestingLive (tecnología, precio de la OPI de Anthropic en 83 dólares)](https://investinglive.com/es/acciones/anthropic-confirma-un-precio-de-opi-de-83-para-980-millones-de-acciones-en-una-operacion-de-81-mil-millones/)
 - [El Nuevo Día / AP (tecnología, Italia multa a Meta por el acceso a fotos de Android)](https://www.elnuevodia.com/noticias/mundo/notas/italia-impone-multa-de-887-millones-a-meta-por-usar-fotos-y-videos-de-android-en-facebook/)
