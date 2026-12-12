@@ -1,8 +1,8 @@
-# Frecuencia Diaria — viernes 11 de diciembre de 2026
+# Frecuencia Diaria — sábado 12 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Mundo se actualiza con el triunfo de Gadi Eisenkot en la votación de confianza de la Knéset, que lo convierte en primer ministro de Israel. Economía se actualiza con la suba de tasas de la Reserva Federal. Tecnología se actualiza con la recuperación del precio de bitcoin por encima de los 50.000 dólares. Política no tuvo cobertura nueva verificable hoy, así que mantiene el contenido de la última edición confirmada.*
+*Nota: Política se actualiza con la negativa de Trump a reemplazar a Pete Hegseth. Tecnología se actualiza con el retroceso de bitcoin tras la suba de tasas de la Fed. Mundo y Economía no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
@@ -28,8 +28,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
 ## Política
 
-- **La Cámara de Representantes de Estados Unidos frena el intento de destituir al secretario de Guerra, Pete Hegseth, por la guerra contra Irán.**
-  La votación, de 211 a 204, envió a comité la resolución del republicano Thomas Massie, lo que en la práctica terminó con la iniciativa. Massie fue el único republicano que apoyó avanzar hacia el juicio político, pese a que el líder demócrata Hakeem Jeffries había respaldado el esfuerzo.
+- **Trump niega que tenga intención de reemplazar a Pete Hegseth, después de que The Washington Post informara que sondeaba posibles sustitutos.**
+  El diario citó a cuatro fuentes según las cuales Trump había consultado a asesores sobre una salida de Hegseth, en medio de presión bipartidista en el Congreso ligada a la negociación del presupuesto militar de 1,5 billones de dólares para 2027. Trump calificó la información de «falsa y completamente infundada» en Truth Social, y el Pentágono y la Casa Blanca respaldaron a su secretario de Guerra.
 
 - **Donald Trump reemplaza a Susie Wiles con Stephen Miller como jefe de gabinete de la Casa Blanca tras la derrota republicana en las elecciones de mitad de mandato.**
   Wiles presentó su renuncia y pasará a la estructura política de Trump, mientras Miller, hasta ahora subjefe de gabinete y uno de los impulsores de la política migratoria y de la guerra contra Irán, ganará más influencia sobre qué decisiones llegan al presidente.
@@ -45,8 +45,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Jensen Huang declara a puerta cerrada ante el Congreso de Estados Unidos sobre sus vínculos con una mujer sospechada de espiar para China.**
   El ex consejero delegado de Nvidia compareció ante comités de la Cámara de Representantes y dijo que no creía haber compartido información confidencial de la empresa con Alice Huang ni que ella fuera una espía del gobierno chino. La comparecencia, en medio de la conferencia de desarrolladores de Nvidia en Washington, también abordó los controles de exportación de chips de inteligencia artificial a China.
 
-- **Bitcoin se recupera de la ola de ventas de diciembre y vuelve a cotizar por encima de los 50.000 dólares.**
-  La moneda subió cerca de un 8 por ciento en un día hasta unos 50.900 dólares, según Binance, tras el desplome de comienzos de mes motivado por el temor a que la inteligencia artificial pueda vulnerar la criptografía. Analistas advierten que el rebote sigue siendo frágil mientras continúen las salidas de los fondos cotizados de bitcoin.
+- **Bitcoin retrocede a unos 48.600 dólares tras la suba de tasas de la Reserva Federal, luego de haber recuperado brevemente los 50.000.**
+  La moneda cayó hasta un 6 por ciento en el día, en un mercado todavía golpeado por el desplome de comienzos de diciembre, motivado por el temor a que la inteligencia artificial pueda vulnerar la criptografía. Analistas de BlackRock advirtieron además que el riesgo de la computación cuántica para la seguridad digital va mucho más allá de bitcoin.
 
 - **Italia multa a Meta con unos 887 millones de dólares por acceder sin consentimiento específico a fotos y videos de usuarios de Android.**
   La autoridad de protección de datos italiana le dio a la empresa 60 días para desactivar la función y pedir una autorización separada. Meta, con unos 20 millones de usuarios de Android afectados en Italia, dijo que recurrirá la sanción.
@@ -78,13 +78,13 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [La República (economía, la Fed ajusta la tasa de interés en 25 pbs y cerrará 2026 en el rango 4-4,25%)](https://www.larepublica.co/globoeconomia/fed-ajusta-la-tasa-de-interes-en-25-pbs-y-cerrara-2026-en-rango-4-4-25-4543383)
 - [Forbes Argentina (economía, la Fed desafió a Trump y volvió a subir la tasa de interés, al rango 4-4,25%)](https://www.forbesargentina.com/money/la-fed-desafio-trump-volvio-subir-tasa-interes-llevo-rango-4-425-n104273)
 - [Emol (economía, IPC de octubre en Estados Unidos)](https://www.emol.com/noticias/Economia/2026/11/10/1216665/eeuu-ipc-inflacion-tasas-fed.html)
-- [Telemundo51 (política, la Cámara rechaza el juicio político a Hegseth)](https://www.telemundo51.com/noticias/eeuu/camara-representantes-rechaza-juicio-politico-pete-hegseth/2847094/)
-- [Voz.us (política, la Cámara frena el intento de Massie)](https://voz.us/es/politica/261111/1000479/la-camara-frena-el-intento-de-thomas-massie-de-destituir-a-hegseth-por-la-guerra-de-iran-y.html)
+- [La Jornada (política, Trump niega tener intenciones de despedir a Hegseth)](https://www.jornada.com.mx/noticia/2026/12/03/mundo/trump-niega-tener-intenciones-de-despedir-a-hegseth)
+- [Moncloa (política, Trump mantiene a Hegseth al frente del Pentágono pese a la revuelta bipartidista)](https://www.moncloa.com/2026/12/04/hegseth-pentagono-trump-revuelta-3480835)
 - [Univision / AP (política, Trump reemplaza a Wiles con Miller)](https://www.univision.com/noticias/politica/donald-trump-reemplaza-a-susie-wiles-con-stephen-miller-como-jefe-de-gabinete-de-la-casa-blanca-tras-la-derrota-del-partido-republicano)
 - [Emol (política, Trump tiene nuevo jefe de gabinete)](https://www.emol.com/noticias/Internacional/2026/11/06/1216380/trump-nuevo-jefe-gabinete-miller.html)
 - [Telemundo / AP (política, demócratas arrebatan el Senado a los republicanos)](https://www.telemundo.com/noticias/noticias-telemundo/elecciones-estados-unidos-2026/los-democratas-arrebatan-el-senado-a-los-republicanos-y-sacuden-el-pod-rcna607372)
-- [La República (tecnología, bitcoin se recupera de ola de ventas y se cotiza por encima de US$ 50.000)](https://larepublica.co/globoeconomia/bitcoin-se-recupera-de-ola-de-ventas-y-se-cotiza-por-encima-de-us-50-000-4543324)
-- [iProUP (tecnología, cuánto vale bitcoin hoy 9 de diciembre de 2026)](https://www.iproup.com/economia-digital/73835-cuanto-vale-bitcoin-hoy-9-de-diciembre-de-2026)
+- [Lexis Noticias (tecnología, bitcoin cae 3% tras superar US$ 50.000 y la Fed sube su tasa)](https://www.lexis.com.ec/noticias/bitcoin-cae-3-tras-superar-usd-50-000-y-la-fed-sube-su-tasa)
+- [iProUP (tecnología, cuánto vale bitcoin hoy 10 de diciembre de 2026)](https://www.iproup.com/economia-digital/73867-cuanto-vale-bitcoin-hoy-10-de-diciembre-de-2026.amp)
 - [La República (tecnología, Huang defiende no haber divulgado secretos de Nvidia)](https://www.larepublica.co/globoeconomia/huang-defiende-no-haber-divulgado-secretos-de-nvidia-y-rol-de-ia-en-ee-uu-4538037)
 - [Tiempo (tecnología, Jensen Huang declara ante el Congreso sobre Alice Huang)](https://www.tiempo.com.mx/internacional/congreso-eu-ceo-jensen-huang-declarar-secretos-nvidia-alice-huang/)
 - [Forbes Argentina (tecnología, Anthropic debuta en el Nasdaq)](https://www.forbesargentina.com/money/anthropic-debuta-nasdaq-us-81340-millones-crecimiento-costos-control-examen-n102906)
