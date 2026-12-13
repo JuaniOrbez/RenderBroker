@@ -1,8 +1,8 @@
-# Frecuencia Diaria — sábado 12 de diciembre de 2026
+# Frecuencia Diaria — domingo 13 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Política se actualiza con la negativa de Trump a reemplazar a Pete Hegseth. Tecnología se actualiza con el retroceso de bitcoin tras la suba de tasas de la Fed. Mundo y Economía no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Tecnología se actualiza con la admisión de Jensen Huang sobre el desvío de chips de Nvidia a China y con la profundización de la caída de bitcoin. Mundo, Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
@@ -42,11 +42,11 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
 ## Tecnología
 
-- **Jensen Huang declara a puerta cerrada ante el Congreso de Estados Unidos sobre sus vínculos con una mujer sospechada de espiar para China.**
-  El ex consejero delegado de Nvidia compareció ante comités de la Cámara de Representantes y dijo que no creía haber compartido información confidencial de la empresa con Alice Huang ni que ella fuera una espía del gobierno chino. La comparecencia, en medio de la conferencia de desarrolladores de Nvidia en Washington, también abordó los controles de exportación de chips de inteligencia artificial a China.
+- **Jensen Huang admite bajo juramento ante el Congreso que chips de Nvidia fueron desviados a China, y promete limitar la venta de su próximo chip de IA.**
+  El ex consejero delegado de Nvidia, en su tercera comparecencia ante legisladores, reconoció que «lamentablemente» hubo chips desviados pese a las restricciones de exportación de Estados Unidos, revirtiendo años de negativas, aunque insistió en que la complejidad de la cadena de suministro no lo justifica. Huang aceptó limitar la venta de los futuros chips Vera Rubin «en coordinación con el Gobierno», pero defendió que restringir a China el acceso a sus productos solo beneficia a competidores como Huawei.
 
-- **Bitcoin retrocede a unos 48.600 dólares tras la suba de tasas de la Reserva Federal, luego de haber recuperado brevemente los 50.000.**
-  La moneda cayó hasta un 6 por ciento en el día, en un mercado todavía golpeado por el desplome de comienzos de diciembre, motivado por el temor a que la inteligencia artificial pueda vulnerar la criptografía. Analistas de BlackRock advirtieron además que el riesgo de la computación cuántica para la seguridad digital va mucho más allá de bitcoin.
+- **Bitcoin profundiza su caída a unos 46.700 dólares, una quinta parte menos que a comienzos de diciembre, en una nueva ola de ventas por liquidez.**
+  El mercado sigue golpeado por el desplome de comienzos de mes, motivado por el temor a que la inteligencia artificial pueda vulnerar la criptografía, y por salidas sostenidas de los fondos cotizados de bitcoin. Analistas de BlackRock advirtieron además que el riesgo de la computación cuántica para la seguridad digital va mucho más allá de bitcoin.
 
 - **Italia multa a Meta con unos 887 millones de dólares por acceder sin consentimiento específico a fotos y videos de usuarios de Android.**
   La autoridad de protección de datos italiana le dio a la empresa 60 días para desactivar la función y pedir una autorización separada. Meta, con unos 20 millones de usuarios de Android afectados en Italia, dijo que recurrirá la sanción.
@@ -83,10 +83,11 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Univision / AP (política, Trump reemplaza a Wiles con Miller)](https://www.univision.com/noticias/politica/donald-trump-reemplaza-a-susie-wiles-con-stephen-miller-como-jefe-de-gabinete-de-la-casa-blanca-tras-la-derrota-del-partido-republicano)
 - [Emol (política, Trump tiene nuevo jefe de gabinete)](https://www.emol.com/noticias/Internacional/2026/11/06/1216380/trump-nuevo-jefe-gabinete-miller.html)
 - [Telemundo / AP (política, demócratas arrebatan el Senado a los republicanos)](https://www.telemundo.com/noticias/noticias-telemundo/elecciones-estados-unidos-2026/los-democratas-arrebatan-el-senado-a-los-republicanos-y-sacuden-el-pod-rcna607372)
-- [Lexis Noticias (tecnología, bitcoin cae 3% tras superar US$ 50.000 y la Fed sube su tasa)](https://www.lexis.com.ec/noticias/bitcoin-cae-3-tras-superar-usd-50-000-y-la-fed-sube-su-tasa)
-- [iProUP (tecnología, cuánto vale bitcoin hoy 10 de diciembre de 2026)](https://www.iproup.com/economia-digital/73867-cuanto-vale-bitcoin-hoy-10-de-diciembre-de-2026.amp)
-- [La República (tecnología, Huang defiende no haber divulgado secretos de Nvidia)](https://www.larepublica.co/globoeconomia/huang-defiende-no-haber-divulgado-secretos-de-nvidia-y-rol-de-ia-en-ee-uu-4538037)
-- [Tiempo (tecnología, Jensen Huang declara ante el Congreso sobre Alice Huang)](https://www.tiempo.com.mx/internacional/congreso-eu-ceo-jensen-huang-declarar-secretos-nvidia-alice-huang/)
+- [Bloomberg (tecnología, Huang admite que chips de Nvidia fueron desviados a China, revirtiendo años de negativas)](https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china)
+- [CNBC (tecnología, legisladores dicen que Jensen Huang admitió el desvío de chips de Nvidia a China)](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
+- [La Jornada San Luis (tecnología, Huang promete reformar la venta de chips para impedir su desvío a China)](https://lajornadasanluis.com.mx/jensen-huang-jefe-de-nvidia-promete-reformar-la-venta-de-chips-para-impedir-su-desvio-a-china/)
+- [La República (tecnología, bitcoin retoma niveles de US$ 46.000 ante una oleada de ventas por liquidez)](https://larepublica.co/globoeconomia/bitcoin-retoma-niveles-de-us-46-000-ante-una-oleada-de-ventas-por-liquidez-4544931)
+- [iProUP (tecnología, cuánto vale bitcoin hoy 11 de diciembre de 2026)](https://www.iproup.com/economia-digital/73924-cuanto-vale-bitcoin-hoy-11-de-diciembre-de-2026)
 - [Forbes Argentina (tecnología, Anthropic debuta en el Nasdaq)](https://www.forbesargentina.com/money/anthropic-debuta-nasdaq-us-81340-millones-crecimiento-costos-control-examen-n102906)
 - [InvestingLive (tecnología, precio de la OPI de Anthropic en 83 dólares)](https://investinglive.com/es/acciones/anthropic-confirma-un-precio-de-opi-de-83-para-980-millones-de-acciones-en-una-operacion-de-81-mil-millones/)
 - [El Nuevo Día / AP (tecnología, Italia multa a Meta por el acceso a fotos de Android)](https://www.elnuevodia.com/noticias/mundo/notas/italia-impone-multa-de-887-millones-a-meta-por-usar-fotos-y-videos-de-android-en-facebook/)
