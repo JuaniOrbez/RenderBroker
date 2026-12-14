@@ -1,8 +1,8 @@
-# Frecuencia Diaria — domingo 13 de diciembre de 2026
+# Frecuencia Diaria — lunes 14 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Tecnología se actualiza con la admisión de Jensen Huang sobre el desvío de chips de Nvidia a China y con la profundización de la caída de bitcoin. Mundo, Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: No hubo cobertura nueva verificable hoy en ninguna de las cuatro categorías, así que esta edición mantiene el contenido de la última edición confirmada.*
 
 ## Mundo
 
