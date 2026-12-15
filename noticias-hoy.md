@@ -1,16 +1,16 @@
-# Frecuencia Diaria — lunes 14 de diciembre de 2026
+# Frecuencia Diaria — martes 15 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: No hubo cobertura nueva verificable hoy en ninguna de las cuatro categorías, así que esta edición mantiene el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con la negociación entre Feijóo y Vox para la investidura. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
 - **Gadi Eisenkot gana el voto de confianza en la Knéset y se convierte en el nuevo primer ministro de Israel, con Netanyahu en la oposición.**
   La votación, celebrada el jueves, terminó 58 a favor y 50 en contra, con el respaldo explícito del partido árabe Raam, la abstención de la Lista Árabe Conjunta y un acuerdo con los ultraortodoxos de Judaísmo Unido de la Torá. El nuevo Gobierno queda a tres escaños de la mayoría absoluta de la Knéset, mientras Netanyahu, que habló 35 minutos pese a tener 20 asignados, pasa a liderar la oposición.
 
-- **El Comité Federal del PSOE respalda por unanimidad a Francina Armengol al frente de la gestora que sucede a Pedro Sánchez.**
-  Armengol, hasta ahora presidenta del Congreso, se convierte en la primera mujer en liderar al PSOE en sus 147 años de historia, con Rebeca Torró como coordinadora de la dirección interina de 22 miembros. El Comité Federal no fijó fecha para el congreso extraordinario que elegirá a un nuevo secretario general.
+- **Feijóo presiona a Vox para cerrar un pacto programático antes del 23 de diciembre, pero ve «muy difícil» investirse antes del 6 de enero.**
+  El PP y Vox negocian un acuerdo con la desregulación y una vicepresidencia como ejes centrales, mientras la inmigración sigue siendo el principal escollo; ambos partidos niegan estar discutiendo la composición de un Gobierno de coalición. Las Cortes se constituyen el 23 de diciembre, y Feijóo —con solo 132 de los 350 diputados— aspira a una investidura rápida para llegar a la Moncloa a mediados de enero, antes de las elecciones autonómicas y municipales de mayo de 2027.
 
 - **La Guardia Civil pide investigar a Pedro Sánchez por su presunta vinculación con la trama de las «cloacas del PSOE».**
   Un informe de la Unidad Central Operativa remitido a la Audiencia Nacional sostiene que Sánchez tuvo un papel relevante en la organización, canalizado sobre todo a través de Santos Cerdán, y que las siglas «P.S.» de las libretas de Leire Díez le corresponderían. Como el presidente está aforado, la decisión de abrir una causa queda en manos de la Fiscalía Anticorrupción y, eventualmente, del Tribunal Supremo; juristas como Baltasar Garzón cuestionan la solidez jurídica del informe, y Sánchez dice afrontar la situación con tranquilidad.
@@ -59,8 +59,9 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [La7 (mundo, Gadi Eisenkot gana el voto de confianza en el Parlamento y se convierte en nuevo primer ministro de Israel)](https://www.la7tv.es/informativos/internacional/gadi-eisenkot-gana-voto-confianza-parlamento-convierte-nuevo-primer-ministro-israel/20261211075351076857.html)
 - [Euronews (mundo, última hora: Eisenkot acaba con Netanyahu y se convierte en el nuevo primer ministro de Israel)](https://es.euronews.com/2026/12/10/eisenkot-presenta-nuevo-gobierno-tensa-sesion-kneset-marcada-ataques-netanyahu)
 - [Atlántico (mundo, Eisenkot desbanca a Netanyahu y se convierte en el nuevo primer ministro de Israel)](https://www.atlantico.net/mundo/eisenkot-desbanca-netanyahu-convierte-nuevo-primer-ministro-israel_1_20261211-4527688.html)
-- [Diari de Tarragona (mundo, Armengol elegida por unanimidad para dirigir la gestora del PSOE, «muro de contención»)](https://www.diaridetarragona.com/espana/277486/armengol-elegida-unanimidad-dirigir-gestora-psoe-muro-contencion.html)
-- [Ara.cat (mundo, Armengol, nueva líder de la gestora del PSOE: «Seremos un muro de contención» frente al PP y Vox)](https://es.ara.cat/politica/armengol-nueva-lider-gestora-psoe-seremos-muro-contencion-pp-vox_1_5934311.html)
+- [elDiario.es (mundo, Feijóo apremia a Vox para perfilar un acuerdo de investidura antes de final de año)](https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13733867_1127292.html)
+- [que.es (mundo, Pacto PP-Vox para la investidura: desregulación y una vicepresidencia como base del acuerdo)](https://www.que.es/2026/12/12/pacto-pp-vox-investidura/)
+- [Moncloa (mundo, Feijóo apuesta por un pacto programático con Vox antes del 23-D y sitúa su investidura después de Reyes)](https://www.moncloa.com/2026/12/07/feijoo-pacto-vox-investidura-reyes-3482512)
 - [El Debate (mundo, la UCO pide investigar a Sánchez por su relación con la trama de las cloacas del PSOE)](https://www.eldebate.com/espana/20261202/uco-pide-investigar-sanchez-relacion-trama-cloacas-psoe_487792.html)
 - [Vozpópuli (mundo, la UCO pide investigar la relación de Pedro Sánchez con las cloacas del PSOE)](https://www.vozpopuli.com/tribunales/la-uco-pide-investigar-la-relacion-de-pedro-sanchez-con-las-cloacas-del-psoe.html)
 - [El Debate (mundo, Sánchez dimite como líder del PSOE y abandona su escaño)](https://www.eldebate.com/espana/20261130/pedro-sanchez-dimite-como-lider-psoe-perder-elecciones-convoca-gestora_486734.html)
