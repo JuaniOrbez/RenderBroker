@@ -1,19 +1,19 @@
-# Frecuencia Diaria — miércoles 16 de diciembre de 2026
+# Frecuencia Diaria — viernes 18 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Mundo se actualiza con la cumbre del G20 en Florida, donde Putin dijo estar abierto a la paz con Ucrania. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con la reunión Sánchez-Feijóo para el traspaso de poderes y con el indulto a más de mil presos políticos en Venezuela. Tecnología se actualiza con el precio de bitcoin, que se perfila como el gran perdedor de 2026. Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
-- **Putin dice en la cumbre del G20 que Rusia está abierta a la paz con Ucrania, pero los líderes europeos responden con contundencia.**
-  En una intervención por video ante la cumbre en Doral, Florida, Putin condicionó cualquier avance a que Kiev confirme su «legitimidad», en referencia a su antigua exigencia de que Ucrania celebre elecciones pese a la ley marcial. Los líderes europeos lo responsabilizaron por completo del conflicto, mientras Trump afirmó que el presidente ucraniano Volodímir Zelenski comparte la culpa con Putin porque «se necesitan dos para bailar el tango».
+- **Sánchez y Feijóo se reúnen en la Moncloa y acuerdan un equipo conjunto para el traspaso de poderes.**
+  Los jefes de gabinete de ambos, Diego Rubio y Alma Ezcurra, junto al ministro Félix Bolaños y Marta Varela del PP, coordinarán el proceso con contacto casi diario. Feijóo pidió transparencia sobre los compromisos adquiridos con la Unión Europea y con Marruecos, y que no se indulte al fiscal general Álvaro García Ortiz, mientras Sánchez prometió un traspaso «ordenado, riguroso y ejemplar».
 
 - **Feijóo presiona a Vox para cerrar un pacto programático antes del 23 de diciembre, pero ve «muy difícil» investirse antes del 6 de enero.**
   El PP y Vox negocian un acuerdo con la desregulación y una vicepresidencia como ejes centrales, mientras la inmigración sigue siendo el principal escollo; ambos partidos niegan estar discutiendo la composición de un Gobierno de coalición. Las Cortes se constituyen el 23 de diciembre, y Feijóo —con solo 132 de los 350 diputados— aspira a una investidura rápida para llegar a la Moncloa a mediados de enero, antes de las elecciones autonómicas y municipales de mayo de 2027.
 
-- **La Guardia Civil pide investigar a Pedro Sánchez por su presunta vinculación con la trama de las «cloacas del PSOE».**
-  Un informe de la Unidad Central Operativa remitido a la Audiencia Nacional sostiene que Sánchez tuvo un papel relevante en la organización, canalizado sobre todo a través de Santos Cerdán, y que las siglas «P.S.» de las libretas de Leire Díez le corresponderían. Como el presidente está aforado, la decisión de abrir una causa queda en manos de la Fiscalía Anticorrupción y, eventualmente, del Tribunal Supremo; juristas como Baltasar Garzón cuestionan la solidez jurídica del informe, y Sánchez dice afrontar la situación con tranquilidad.
+- **La presidenta interina de Venezuela, Delcy Rodríguez, firma un indulto para más de mil presos políticos.**
+  Rodríguez lo presentó como la medida de gracia más amplia en la historia del país, y decenas de personas ya fueron liberadas de cárceles como El Rodeo. Organizaciones como Foro Penal cuestionan las cifras oficiales y piden verificar caso por caso cuántos presos de conciencia siguen detenidos.
 
 ## Economía
 
@@ -45,33 +45,30 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Jensen Huang admite bajo juramento ante el Congreso que chips de Nvidia fueron desviados a China, y promete limitar la venta de su próximo chip de IA.**
   El ex consejero delegado de Nvidia, en su tercera comparecencia ante legisladores, reconoció que «lamentablemente» hubo chips desviados pese a las restricciones de exportación de Estados Unidos, revirtiendo años de negativas, aunque insistió en que la complejidad de la cadena de suministro no lo justifica. Huang aceptó limitar la venta de los futuros chips Vera Rubin «en coordinación con el Gobierno», pero defendió que restringir a China el acceso a sus productos solo beneficia a competidores como Huawei.
 
-- **Bitcoin profundiza su caída a unos 46.700 dólares, una quinta parte menos que a comienzos de diciembre, en una nueva ola de ventas por liquidez.**
-  El mercado sigue golpeado por el desplome de comienzos de mes, motivado por el temor a que la inteligencia artificial pueda vulnerar la criptografía, y por salidas sostenidas de los fondos cotizados de bitcoin. Analistas de BlackRock advirtieron además que el riesgo de la computación cuántica para la seguridad digital va mucho más allá de bitcoin.
-
 - **Italia multa a Meta con unos 887 millones de dólares por acceder sin consentimiento específico a fotos y videos de usuarios de Android.**
   La autoridad de protección de datos italiana le dio a la empresa 60 días para desactivar la función y pedir una autorización separada. Meta, con unos 20 millones de usuarios de Android afectados en Italia, dijo que recurrirá la sanción.
+
+- **Bitcoin se perfila como el gran perdedor de 2026, con una caída acumulada de alrededor del 50 por ciento, mayor que la del oro y los bonos.**
+  La moneda, que arrancó el año en torno a los 87.600 dólares, cotiza ahora cerca de los 43.000, tras cortar brevemente una racha de nueve semanas consecutivas de caídas. El mercado sigue golpeado por el desplome de comienzos de mes, motivado por el temor a que la inteligencia artificial pueda vulnerar la criptografía, y por salidas sostenidas de los fondos cotizados de bitcoin.
 
 - **Anthropic debuta en el Nasdaq con una de las mayores salidas a bolsa de la historia, valorada en alrededor de un billón de dólares.**
   La empresa de inteligencia artificial, creadora de Claude, fijó el precio de su oferta pública inicial en 83 dólares por acción, para unos 980 millones de acciones. La cifra quedó muy por debajo de los 2 billones de dólares de valoración que se habían especulado meses atrás.
 
 ## Fuentes
 
-- [Houston Chronicle / AP (mundo, Putin dice al G20 que Rusia está abierta a la paz con Ucrania, pero Europa responde con contundencia)](https://www.houstonchronicle.com/news/article/putin-dice-al-g20-que-rusia-est-abierta-a-la-22582182.php)
-- [Chron / AP (mundo, Putin dice al G20 que Rusia está abierta a la paz con Ucrania; líderes europeos responden)](https://www.chron.com/news/article/putin-dice-al-g20-que-rusia-est-abierta-a-la-22580914.php)
+- [La República / Bloomberg (mundo, Sánchez y Feijóo acuerdan un equipo de trabajo para el traspaso de poderes)](https://www.larepublica.co/globoeconomia/sanchez-y-feijoo-acuerdan-un-equipo-de-trabajo-para-el-traspaso-de-poderes-4546425)
+- [Vozpópuli (mundo, Feijóo exige seis cuestiones a Sánchez en el traspaso de gobierno)](https://www.vozpopuli.com/espana/politica/feijoo-exige-seis-cuestiones-a-sanchez-en-el-traspaso-de-gobierno-transparencia-con-marruecos-y-que-no-indulte-a-garcia-ortiz.html)
+- [Euronews (mundo, Venezuela amnistía a más de un millar de presos políticos, Rodríguez libera a un número indeterminado de ellos)](https://es.euronews.com/2026/12/15/venezuela-amnistia-a-mas-de-un-millar-de-presos-politicos-rodriguez-libera-a-un-numero-ind)
+- [Infobae (mundo, Delcy Rodríguez anunció nuevas excarcelaciones de presos políticos ante la presión internacional)](https://www.infobae.com/venezuela/2026/12/02/delcy-rodriguez-anuncio-nuevas-excarcelaciones-de-presos-politicos-ante-la-presion-internacional/)
 - [elDiario.es (mundo, Feijóo apremia a Vox para perfilar un acuerdo de investidura antes de final de año)](https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13733867_1127292.html)
 - [que.es (mundo, Pacto PP-Vox para la investidura: desregulación y una vicepresidencia como base del acuerdo)](https://www.que.es/2026/12/12/pacto-pp-vox-investidura/)
 - [Moncloa (mundo, Feijóo apuesta por un pacto programático con Vox antes del 23-D y sitúa su investidura después de Reyes)](https://www.moncloa.com/2026/12/07/feijoo-pacto-vox-investidura-reyes-3482512)
-- [El Debate (mundo, la UCO pide investigar a Sánchez por su relación con la trama de las cloacas del PSOE)](https://www.eldebate.com/espana/20261202/uco-pide-investigar-sanchez-relacion-trama-cloacas-psoe_487792.html)
-- [Vozpópuli (mundo, la UCO pide investigar la relación de Pedro Sánchez con las cloacas del PSOE)](https://www.vozpopuli.com/tribunales/la-uco-pide-investigar-la-relacion-de-pedro-sanchez-con-las-cloacas-del-psoe.html)
-- [El Debate (mundo, Sánchez dimite como líder del PSOE y abandona su escaño)](https://www.eldebate.com/espana/20261130/pedro-sanchez-dimite-como-lider-psoe-perder-elecciones-convoca-gestora_486734.html)
-- [El Español (mundo, Sánchez dimite y no recogerá su acta: gestora hasta el próximo congreso)](https://www.elespanol.com/espana/politica/20261130/pedro-sanchez-dimite-secretario-general-psoe-perder-elecciones/1003744477699_0.html)
-- [La Tercera (mundo, Sánchez dimite como secretario general del PSOE)](https://www.latercera.com/mundo/noticia/pedro-sanchez-dimite-como-secretario-general-del-psoe-y-el-partido-estara-dirigido-por-una-comision-gestora/)
 - [The Objective (mundo, resultados de las elecciones generales: escaños, votos y participación del 29-N)](https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/)
 - [elDiario.es (mundo, última hora de las elecciones generales 2026: Vox, Senado y mayoría)](https://eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html)
 - [Ministerio del Interior (mundo, dispositivo de escrutinio provisional de las elecciones del 29N)](https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/)
 - [Democrata.es (mundo, encuesta 40dB acorta distancia entre PP y PSOE)](https://www.democrata.es/encuestas/elecciones-generales/encuesta-elecciones-generales-pp-pierde-seis-escanos-psoe-recorta-distancias/)
 - [Democrata.es (mundo, tracking diario Sigma Dos para las elecciones del 29N)](https://www.democrata.es/demodata/tracking-diario-sigma-dos-elecciones-29n/)
-- [Al Jazeera (mundo, España aprueba reformas de vivienda tras la huelga general)](https://www.aljazeera.com/news/2026/11/12/spain-approves-housing-reforms-after-nationwide-strike-over-costs)
+- [Al Jazeera (mundo, España aprueba reformas de vivienda tras la huelga general)](https://www.aljazeera.com/news/2026/11/12/spain-approves-housing-reforms-after-nationwide-strike-after-costs)
 - [Bolsamanía (mundo, el Congreso aprueba el decreto de medidas de vivienda)](https://www.bolsamania.com/noticias/economia/congreso-aprueba-decreto-medidas-vivienda-deja-caer-alquiler-indefinido--24146538.html)
 - [Democrata.es (mundo, promedio de encuestas para las elecciones generales)](https://www.democrata.es/encuestas/elecciones-generales/promedio-encuestas-elecciones-generales-adelanto-electoral-2026/)
 - [Pasquale Pillitteri (economía, FMI y riesgo de burbuja de IA)](https://pasqualepillitteri.it/es/news/24794/burbuja-ia-fmi-avisa-650000-millones-deuda-nasdaq-cae)
@@ -83,11 +80,14 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Univision / AP (política, Trump reemplaza a Wiles con Miller)](https://www.univision.com/noticias/politica/donald-trump-reemplaza-a-susie-wiles-con-stephen-miller-como-jefe-de-gabinete-de-la-casa-blanca-tras-la-derrota-del-partido-republicano)
 - [Emol (política, Trump tiene nuevo jefe de gabinete)](https://www.emol.com/noticias/Internacional/2026/11/06/1216380/trump-nuevo-jefe-gabinete-miller.html)
 - [Telemundo / AP (política, demócratas arrebatan el Senado a los republicanos)](https://www.telemundo.com/noticias/noticias-telemundo/elecciones-estados-unidos-2026/los-democratas-arrebatan-el-senado-a-los-republicanos-y-sacuden-el-pod-rcna607372)
+- [Al Jazeera (política, demócratas ganan el Senado)](https://aljazeera.com/news/2026/11/4/democratic-party-flips-us-senate-in-2026-midterm-elections)
+- [Observador.cr (política, demócratas toman el control total del Congreso)](https://observador.cr/los-democratas-toman-el-control-total-del-congreso-de-ee-uu-muchos-republicanos-culpan-a-trump-por-la-derrota/)
+- [CalMatters (política, Newsom conmuta las condenas a muerte)](https://calmatters.org/justice/2026/11/gavin-newsom-death-penalty-commutation/)
 - [Bloomberg (tecnología, Huang admite que chips de Nvidia fueron desviados a China, revirtiendo años de negativas)](https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china)
 - [CNBC (tecnología, legisladores dicen que Jensen Huang admitió el desvío de chips de Nvidia a China)](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
 - [La Jornada San Luis (tecnología, Huang promete reformar la venta de chips para impedir su desvío a China)](https://lajornadasanluis.com.mx/jensen-huang-jefe-de-nvidia-promete-reformar-la-venta-de-chips-para-impedir-su-desvio-a-china/)
-- [La República (tecnología, bitcoin retoma niveles de US$ 46.000 ante una oleada de ventas por liquidez)](https://larepublica.co/globoeconomia/bitcoin-retoma-niveles-de-us-46-000-ante-una-oleada-de-ventas-por-liquidez-4544931)
-- [iProUP (tecnología, cuánto vale bitcoin hoy 11 de diciembre de 2026)](https://www.iproup.com/economia-digital/73924-cuanto-vale-bitcoin-hoy-11-de-diciembre-de-2026)
+- [La República / Bloomberg (tecnología, bitcoin es el gran perdedor de 2026 con caída de 50% más que oro y bonos)](https://larepublica.co/globoeconomia/bitcoin-es-el-gran-perdedor-de-2026-con-caida-de-50-mas-que-oro-y-bonos-4548381)
+- [Cryptoticker (tecnología, mercado cripto 16 de diciembre de 2026: bitcoin en 43.800 dólares)](https://cryptoticker.io/es/mercado-cripto-16-de-diciembre-de-2026/)
 - [Forbes Argentina (tecnología, Anthropic debuta en el Nasdaq)](https://www.forbesargentina.com/money/anthropic-debuta-nasdaq-us-81340-millones-crecimiento-costos-control-examen-n102906)
 - [InvestingLive (tecnología, precio de la OPI de Anthropic en 83 dólares)](https://investinglive.com/es/acciones/anthropic-confirma-un-precio-de-opi-de-83-para-980-millones-de-acciones-en-una-operacion-de-81-mil-millones/)
 - [El Nuevo Día / AP (tecnología, Italia multa a Meta por el acceso a fotos de Android)](https://www.elnuevodia.com/noticias/mundo/notas/italia-impone-multa-de-887-millones-a-meta-por-usar-fotos-y-videos-de-android-en-facebook/)
