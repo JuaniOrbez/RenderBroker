@@ -1,8 +1,8 @@
-# Frecuencia Diaria — viernes 18 de diciembre de 2026
+# Frecuencia Diaria — sábado 19 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Mundo se actualiza con la reunión Sánchez-Feijóo para el traspaso de poderes y con el indulto a más de mil presos políticos en Venezuela. Tecnología se actualiza con el precio de bitcoin, que se perfila como el gran perdedor de 2026. Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Política se actualiza con la primera anulación de un veto de Trump en su segundo mandato, sobre los archivos de Epstein. Mundo, Economía y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
@@ -28,8 +28,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
 ## Política
 
-- **Trump niega que tenga intención de reemplazar a Pete Hegseth, después de que The Washington Post informara que sondeaba posibles sustitutos.**
-  El diario citó a cuatro fuentes según las cuales Trump había consultado a asesores sobre una salida de Hegseth, en medio de presión bipartidista en el Congreso ligada a la negociación del presupuesto militar de 1,5 billones de dólares para 2027. Trump calificó la información de «falsa y completamente infundada» en Truth Social, y el Pentágono y la Casa Blanca respaldaron a su secretario de Guerra.
+- **El Congreso de Estados Unidos anula por primera vez un veto de Trump en su segundo mandato, y la ley que destraba los archivos de Epstein entra en vigor.**
+  La Cámara de Representantes votó 415 a 5 y el Senado 98 a 1 para revertir el veto, que Trump había firmado calificando la norma de «inconstitucional» apenas minutos antes de que entrara en vigor. La ley permitirá a víctimas, fiscales estatales y legisladores demandar al Departamento de Justicia si oculta o tacha indebidamente documentos de la investigación sobre Jeffrey Epstein, aunque el Gobierno ya anunció que impugnará la norma en los tribunales.
 
 - **Donald Trump reemplaza a Susie Wiles con Stephen Miller como jefe de gabinete de la Casa Blanca tras la derrota republicana en las elecciones de mitad de mandato.**
   Wiles presentó su renuncia y pasará a la estructura política de Trump, mientras Miller, hasta ahora subjefe de gabinete y uno de los impulsores de la política migratoria y de la guerra contra Irán, ganará más influencia sobre qué decisiones llegan al presidente.
@@ -75,8 +75,9 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [La República (economía, la Fed ajusta la tasa de interés en 25 pbs y cerrará 2026 en el rango 4-4,25%)](https://www.larepublica.co/globoeconomia/fed-ajusta-la-tasa-de-interes-en-25-pbs-y-cerrara-2026-en-rango-4-4-25-4543383)
 - [Forbes Argentina (economía, la Fed desafió a Trump y volvió a subir la tasa de interés, al rango 4-4,25%)](https://www.forbesargentina.com/money/la-fed-desafio-trump-volvio-subir-tasa-interes-llevo-rango-4-425-n104273)
 - [Emol (economía, IPC de octubre en Estados Unidos)](https://www.emol.com/noticias/Economia/2026/11/10/1216665/eeuu-ipc-inflacion-tasas-fed.html)
-- [La Jornada (política, Trump niega tener intenciones de despedir a Hegseth)](https://www.jornada.com.mx/noticia/2026/12/03/mundo/trump-niega-tener-intenciones-de-despedir-a-hegseth)
-- [Moncloa (política, Trump mantiene a Hegseth al frente del Pentágono pese a la revuelta bipartidista)](https://www.moncloa.com/2026/12/04/hegseth-pentagono-trump-revuelta-3480835)
+- [OnCubaNews (política, el Congreso tumba el veto de Trump por abrumadora mayoría y la ley sobre los archivos de Epstein entra en vigor)](https://oncubanews.com/mundo/ee-uu/el-congreso-tumba-el-veto-de-trump-por-abrumadora-mayoria-y-la-ley-sobre-los-archivos-de-epstein-entra-en-vigor/)
+- [Telemundo (política, el Senado anula el veto de Trump a la publicación de más archivos del caso Epstein)](https://www.telemundo.com/noticias/noticias-telemundo/politica/camara-de-representantes-anula-veto-de-trump-a-proyecto-ley-epstein-rcna615166)
+- [ABC Economía (política, Congreso tumba veto de Trump sobre archivos Epstein)](https://abceconomia.co/2026/12/18/congreso-tumba-veto-trump-ley-archivos-epstein-entra-en-vigor/)
 - [Univision / AP (política, Trump reemplaza a Wiles con Miller)](https://www.univision.com/noticias/politica/donald-trump-reemplaza-a-susie-wiles-con-stephen-miller-como-jefe-de-gabinete-de-la-casa-blanca-tras-la-derrota-del-partido-republicano)
 - [Emol (política, Trump tiene nuevo jefe de gabinete)](https://www.emol.com/noticias/Internacional/2026/11/06/1216380/trump-nuevo-jefe-gabinete-miller.html)
 - [Telemundo / AP (política, demócratas arrebatan el Senado a los republicanos)](https://www.telemundo.com/noticias/noticias-telemundo/elecciones-estados-unidos-2026/los-democratas-arrebatan-el-senado-a-los-republicanos-y-sacuden-el-pod-rcna607372)
