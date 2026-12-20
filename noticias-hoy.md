@@ -1,8 +1,8 @@
-# Frecuencia Diaria — sábado 19 de diciembre de 2026
+# Frecuencia Diaria — domingo 20 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Política se actualiza con la primera anulación de un veto de Trump en su segundo mandato, sobre los archivos de Epstein. Mundo, Economía y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: No hubo cobertura nueva verificable hoy en ninguna de las cuatro categorías, así que esta edición mantiene el contenido de la última edición confirmada.*
 
 ## Mundo
 
