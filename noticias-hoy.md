@@ -1,4 +1,4 @@
-# Frecuencia Diaria — domingo 20 de diciembre de 2026
+# Frecuencia Diaria — lunes 21 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
