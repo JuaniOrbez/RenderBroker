@@ -1,19 +1,19 @@
-# Frecuencia Diaria — lunes 21 de diciembre de 2026
+# Frecuencia Diaria — martes 22 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: No hubo cobertura nueva verificable hoy en ninguna de las cuatro categorías, así que esta edición mantiene el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con la crisis política en Bélgica y con la creciente tensión entre Estados Unidos y Cuba. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
-- **Sánchez y Feijóo se reúnen en la Moncloa y acuerdan un equipo conjunto para el traspaso de poderes.**
-  Los jefes de gabinete de ambos, Diego Rubio y Alma Ezcurra, junto al ministro Félix Bolaños y Marta Varela del PP, coordinarán el proceso con contacto casi diario. Feijóo pidió transparencia sobre los compromisos adquiridos con la Unión Europea y con Marruecos, y que no se indulte al fiscal general Álvaro García Ortiz, mientras Sánchez prometió un traspaso «ordenado, riguroso y ejemplar».
+- **Bélgica entra en crisis política tras la segunda renuncia de Bart De Wever como primer ministro en poco más de un mes.**
+  De Wever dimitió el 12 de diciembre después de que fracasaran las negociaciones presupuestarias con sus socios de coalición sobre un ajuste de 10.000 millones de euros para 2029, con el país en un déficit del 5,2 por ciento del PIB. El rey Felipe aceptó la renuncia y mantuvo al Gobierno en funciones; días después, De Wever se mostró a favor de adelantar elecciones.
+
+- **Crece la tensión entre Estados Unidos y Cuba por reportes de que la Casa Blanca planea una operación militar para desplazar a la cúpula cubana.**
+  Según medios como The Atlantic y CNN, el plan podría autorizarse este mismo mes, antes de que el nuevo Congreso de mayoría demócrata asuma en enero, aunque no hay una orden confirmada ni una fecha definida. Trump dijo que su gobierno «todavía» no contempla una intervención militar, pero calificó a Cuba de «nación fallida» en la cumbre del G20 y advirtió que «algo va a pasar» con la isla en los próximos dos años; legisladores demócratas lo acusaron de «conspirar» una operación «ilegal e innecesaria».
 
 - **Feijóo presiona a Vox para cerrar un pacto programático antes del 23 de diciembre, pero ve «muy difícil» investirse antes del 6 de enero.**
   El PP y Vox negocian un acuerdo con la desregulación y una vicepresidencia como ejes centrales, mientras la inmigración sigue siendo el principal escollo; ambos partidos niegan estar discutiendo la composición de un Gobierno de coalición. Las Cortes se constituyen el 23 de diciembre, y Feijóo —con solo 132 de los 350 diputados— aspira a una investidura rápida para llegar a la Moncloa a mediados de enero, antes de las elecciones autonómicas y municipales de mayo de 2027.
-
-- **La presidenta interina de Venezuela, Delcy Rodríguez, firma un indulto para más de mil presos políticos.**
-  Rodríguez lo presentó como la medida de gracia más amplia en la historia del país, y decenas de personas ya fueron liberadas de cárceles como El Rodeo. Organizaciones como Foro Penal cuestionan las cifras oficiales y piden verificar caso por caso cuántos presos de conciencia siguen detenidos.
 
 ## Economía
 
@@ -56,10 +56,10 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
 ## Fuentes
 
-- [La República / Bloomberg (mundo, Sánchez y Feijóo acuerdan un equipo de trabajo para el traspaso de poderes)](https://www.larepublica.co/globoeconomia/sanchez-y-feijoo-acuerdan-un-equipo-de-trabajo-para-el-traspaso-de-poderes-4546425)
-- [Vozpópuli (mundo, Feijóo exige seis cuestiones a Sánchez en el traspaso de gobierno)](https://www.vozpopuli.com/espana/politica/feijoo-exige-seis-cuestiones-a-sanchez-en-el-traspaso-de-gobierno-transparencia-con-marruecos-y-que-no-indulte-a-garcia-ortiz.html)
-- [Euronews (mundo, Venezuela amnistía a más de un millar de presos políticos, Rodríguez libera a un número indeterminado de ellos)](https://es.euronews.com/2026/12/15/venezuela-amnistia-a-mas-de-un-millar-de-presos-politicos-rodriguez-libera-a-un-numero-ind)
-- [Infobae (mundo, Delcy Rodríguez anunció nuevas excarcelaciones de presos políticos ante la presión internacional)](https://www.infobae.com/venezuela/2026/12/02/delcy-rodriguez-anuncio-nuevas-excarcelaciones-de-presos-politicos-ante-la-presion-internacional/)
+- [France 24 (mundo, colapsa el gobierno en Bélgica: el primer ministro dimite por falta de acuerdo presupuestario)](https://www.france24.com/es/europa/20261212-colapsa-el-gobierno-en-b%C3%A9lgica-el-primer-ministro-dimite-por-falta-de-acuerdo-presupuestario)
+- [Moncloa (mundo, cae el gobierno belga de De Wever al fracasar el presupuesto y el rey Felipe lo mantiene en funciones)](https://www.moncloa.com/2026/12/12/gobierno-belga-de-wever-presupuesto-3485976)
+- [Valora Analitik (mundo, crece la tensión entre Estados Unidos y Cuba: demócratas acusan a Trump de preparar una intervención militar)](https://valoraanalitik.com/crece-la-tension-entre-estados-unidos-y-cuba-democratas-acusan-a-trump-de-preparar-una-intervencion-militar)
+- [elDiario.com (mundo, Trump: no contempla acción militar contra Cuba)](https://eldiario.com/2026/12/13/trump-no-accion-militar-cuba/)
 - [elDiario.es (mundo, Feijóo apremia a Vox para perfilar un acuerdo de investidura antes de final de año)](https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13733867_1127292.html)
 - [que.es (mundo, Pacto PP-Vox para la investidura: desregulación y una vicepresidencia como base del acuerdo)](https://www.que.es/2026/12/12/pacto-pp-vox-investidura/)
 - [Moncloa (mundo, Feijóo apuesta por un pacto programático con Vox antes del 23-D y sitúa su investidura después de Reyes)](https://www.moncloa.com/2026/12/07/feijoo-pacto-vox-investidura-reyes-3482512)
