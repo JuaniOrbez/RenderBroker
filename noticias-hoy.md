@@ -1,8 +1,8 @@
-# Frecuencia Diaria — martes 22 de diciembre de 2026
+# Frecuencia Diaria — miércoles 23 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Mundo se actualiza con la crisis política en Bélgica y con la creciente tensión entre Estados Unidos y Cuba. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con el reparto de las Mesas del Congreso y el Senado entre PP y Vox, con el pacto de Gobierno aplazado. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
@@ -12,8 +12,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Crece la tensión entre Estados Unidos y Cuba por reportes de que la Casa Blanca planea una operación militar para desplazar a la cúpula cubana.**
   Según medios como The Atlantic y CNN, el plan podría autorizarse este mismo mes, antes de que el nuevo Congreso de mayoría demócrata asuma en enero, aunque no hay una orden confirmada ni una fecha definida. Trump dijo que su gobierno «todavía» no contempla una intervención militar, pero calificó a Cuba de «nación fallida» en la cumbre del G20 y advirtió que «algo va a pasar» con la isla en los próximos dos años; legisladores demócratas lo acusaron de «conspirar» una operación «ilegal e innecesaria».
 
-- **Feijóo presiona a Vox para cerrar un pacto programático antes del 23 de diciembre, pero ve «muy difícil» investirse antes del 6 de enero.**
-  El PP y Vox negocian un acuerdo con la desregulación y una vicepresidencia como ejes centrales, mientras la inmigración sigue siendo el principal escollo; ambos partidos niegan estar discutiendo la composición de un Gobierno de coalición. Las Cortes se constituyen el 23 de diciembre, y Feijóo —con solo 132 de los 350 diputados— aspira a una investidura rápida para llegar a la Moncloa a mediados de enero, antes de las elecciones autonómicas y municipales de mayo de 2027.
+- **El PP y Vox cierran el reparto de las Mesas del Congreso y el Senado, pero aplazan el pacto de Gobierno más allá de la constitución de las Cortes.**
+  El PP se quedaría con las dos presidencias, y Vox con una vicepresidencia y una secretaría en la Mesa del Congreso, en una alianza que sumaría cinco de los nueve asientos frente a los cuatro de la izquierda. Ambos partidos insisten en que negocian el acuerdo de Gobierno por separado, aunque reconocen que los dos pactos están ligados, y descartaron cerrarlo antes de que las Cortes se constituyeran este miércoles; la investidura de Feijóo queda para enero.
 
 ## Economía
 
@@ -60,9 +60,9 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Moncloa (mundo, cae el gobierno belga de De Wever al fracasar el presupuesto y el rey Felipe lo mantiene en funciones)](https://www.moncloa.com/2026/12/12/gobierno-belga-de-wever-presupuesto-3485976)
 - [Valora Analitik (mundo, crece la tensión entre Estados Unidos y Cuba: demócratas acusan a Trump de preparar una intervención militar)](https://valoraanalitik.com/crece-la-tension-entre-estados-unidos-y-cuba-democratas-acusan-a-trump-de-preparar-una-intervencion-militar)
 - [elDiario.com (mundo, Trump: no contempla acción militar contra Cuba)](https://eldiario.com/2026/12/13/trump-no-accion-militar-cuba/)
-- [elDiario.es (mundo, Feijóo apremia a Vox para perfilar un acuerdo de investidura antes de final de año)](https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13733867_1127292.html)
-- [que.es (mundo, Pacto PP-Vox para la investidura: desregulación y una vicepresidencia como base del acuerdo)](https://www.que.es/2026/12/12/pacto-pp-vox-investidura/)
-- [Moncloa (mundo, Feijóo apuesta por un pacto programático con Vox antes del 23-D y sitúa su investidura después de Reyes)](https://www.moncloa.com/2026/12/07/feijoo-pacto-vox-investidura-reyes-3482512)
+- [El Español (mundo, el PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox en las negociaciones para formar gobierno)](https://www.elespanol.com/espana/politica/20261221/pp-presidira-congreso-senado-llegar-acuerdo-vox-negociaciones-formar-gobierno/1003744502193_0.html)
+- [Moncloa (mundo, Feijóo cierra el acuerdo PP-Vox: los populares presidirán el Congreso y el Senado)](https://www.moncloa.com/2026/12/21/acuerdo-pp-vox-presidir-congreso-senado-3491245)
+- [Diario en Positivo (mundo, PP y Vox acuerdan las Mesas de Congreso y Senado, pero sin pacto programático antes del día 23)](https://www.diarioenpositivo.com/politica/pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado/20261221185913101367.html)
 - [The Objective (mundo, resultados de las elecciones generales: escaños, votos y participación del 29-N)](https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/)
 - [elDiario.es (mundo, última hora de las elecciones generales 2026: Vox, Senado y mayoría)](https://eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html)
 - [Ministerio del Interior (mundo, dispositivo de escrutinio provisional de las elecciones del 29N)](https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/)
