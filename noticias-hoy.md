@@ -1,16 +1,16 @@
-# Frecuencia Diaria — miércoles 23 de diciembre de 2026
+# Frecuencia Diaria — jueves 24 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Mundo se actualiza con el reparto de las Mesas del Congreso y el Senado entre PP y Vox, con el pacto de Gobierno aplazado. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con el rechazo bipartidista en el Congreso de EE. UU. a una eventual operación militar de Trump contra Cuba. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
 - **Bélgica entra en crisis política tras la segunda renuncia de Bart De Wever como primer ministro en poco más de un mes.**
   De Wever dimitió el 12 de diciembre después de que fracasaran las negociaciones presupuestarias con sus socios de coalición sobre un ajuste de 10.000 millones de euros para 2029, con el país en un déficit del 5,2 por ciento del PIB. El rey Felipe aceptó la renuncia y mantuvo al Gobierno en funciones; días después, De Wever se mostró a favor de adelantar elecciones.
 
-- **Crece la tensión entre Estados Unidos y Cuba por reportes de que la Casa Blanca planea una operación militar para desplazar a la cúpula cubana.**
-  Según medios como The Atlantic y CNN, el plan podría autorizarse este mismo mes, antes de que el nuevo Congreso de mayoría demócrata asuma en enero, aunque no hay una orden confirmada ni una fecha definida. Trump dijo que su gobierno «todavía» no contempla una intervención militar, pero calificó a Cuba de «nación fallida» en la cumbre del G20 y advirtió que «algo va a pasar» con la isla en los próximos dos años; legisladores demócratas lo acusaron de «conspirar» una operación «ilegal e innecesaria».
+- **Demócratas y republicanos del Congreso de Estados Unidos rechazan una eventual operación militar de Trump contra Cuba.**
+  Ante reportes de que la Casa Blanca planea una acción militar para desplazar a la cúpula cubana, legisladores de ambos partidos sostienen que un nuevo conflicto necesitaría antes el aval del Congreso. Gregory Meeks, quien presidirá el Comité de Asuntos Exteriores de la Cámara cuando asuma la nueva mayoría demócrata en enero, anunció una propuesta para impedir el uso de fondos en una guerra o «aventuras militares temerarias» contra la isla; Trump dijo que su gobierno «todavía» no contempla una intervención, pero calificó a Cuba de «nación fallida» y advirtió que «algo va a pasar» con la isla en los próximos dos años.
 
 - **El PP y Vox cierran el reparto de las Mesas del Congreso y el Senado, pero aplazan el pacto de Gobierno más allá de la constitución de las Cortes.**
   El PP se quedaría con las dos presidencias, y Vox con una vicepresidencia y una secretaría en la Mesa del Congreso, en una alianza que sumaría cinco de los nueve asientos frente a los cuatro de la izquierda. Ambos partidos insisten en que negocian el acuerdo de Gobierno por separado, aunque reconocen que los dos pactos están ligados, y descartaron cerrarlo antes de que las Cortes se constituyeran este miércoles; la investidura de Feijóo queda para enero.
@@ -58,7 +58,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
 - [France 24 (mundo, colapsa el gobierno en Bélgica: el primer ministro dimite por falta de acuerdo presupuestario)](https://www.france24.com/es/europa/20261212-colapsa-el-gobierno-en-b%C3%A9lgica-el-primer-ministro-dimite-por-falta-de-acuerdo-presupuestario)
 - [Moncloa (mundo, cae el gobierno belga de De Wever al fracasar el presupuesto y el rey Felipe lo mantiene en funciones)](https://www.moncloa.com/2026/12/12/gobierno-belga-de-wever-presupuesto-3485976)
-- [Valora Analitik (mundo, crece la tensión entre Estados Unidos y Cuba: demócratas acusan a Trump de preparar una intervención militar)](https://valoraanalitik.com/crece-la-tension-entre-estados-unidos-y-cuba-democratas-acusan-a-trump-de-preparar-una-intervencion-militar)
+- [TeleSUR (mundo, demócratas y republicanos rechazan una eventual operación militar de Trump contra Cuba)](https://www.telesurtv.net/democratas-republicanos-rechazan-trump-cuba/)
+- [El Heraldo (mundo, demócratas acusan a Trump de conspirar para lanzar una operación militar en Cuba)](https://www.elheraldo.co/mundo/2026/12/21/democratas-acusan-a-trump-de-conspirar-para-lanzar-una-operacion-militar-en-cuba/)
 - [elDiario.com (mundo, Trump: no contempla acción militar contra Cuba)](https://eldiario.com/2026/12/13/trump-no-accion-militar-cuba/)
 - [El Español (mundo, el PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox en las negociaciones para formar gobierno)](https://www.elespanol.com/espana/politica/20261221/pp-presidira-congreso-senado-llegar-acuerdo-vox-negociaciones-formar-gobierno/1003744502193_0.html)
 - [Moncloa (mundo, Feijóo cierra el acuerdo PP-Vox: los populares presidirán el Congreso y el Senado)](https://www.moncloa.com/2026/12/21/acuerdo-pp-vox-presidir-congreso-senado-3491245)
