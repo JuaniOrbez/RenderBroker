@@ -1,8 +1,8 @@
-# Frecuencia Diaria — jueves 24 de diciembre de 2026
+# Frecuencia Diaria — viernes 25 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Mundo se actualiza con el rechazo bipartidista en el Congreso de EE. UU. a una eventual operación militar de Trump contra Cuba. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con la confirmación de Abascal de que Vox respaldará la investidura de Feijóo, y con el calendario de la ronda de consultas con el Rey. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
@@ -12,8 +12,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Demócratas y republicanos del Congreso de Estados Unidos rechazan una eventual operación militar de Trump contra Cuba.**
   Ante reportes de que la Casa Blanca planea una acción militar para desplazar a la cúpula cubana, legisladores de ambos partidos sostienen que un nuevo conflicto necesitaría antes el aval del Congreso. Gregory Meeks, quien presidirá el Comité de Asuntos Exteriores de la Cámara cuando asuma la nueva mayoría demócrata en enero, anunció una propuesta para impedir el uso de fondos en una guerra o «aventuras militares temerarias» contra la isla; Trump dijo que su gobierno «todavía» no contempla una intervención, pero calificó a Cuba de «nación fallida» y advirtió que «algo va a pasar» con la isla en los próximos dos años.
 
-- **El PP y Vox cierran el reparto de las Mesas del Congreso y el Senado, pero aplazan el pacto de Gobierno más allá de la constitución de las Cortes.**
-  El PP se quedaría con las dos presidencias, y Vox con una vicepresidencia y una secretaría en la Mesa del Congreso, en una alianza que sumaría cinco de los nueve asientos frente a los cuatro de la izquierda. Ambos partidos insisten en que negocian el acuerdo de Gobierno por separado, aunque reconocen que los dos pactos están ligados, y descartaron cerrarlo antes de que las Cortes se constituyeran este miércoles; la investidura de Feijóo queda para enero.
+- **Abascal da por hecha la investidura de Feijóo, aunque PP y Vox podrían llegar a la ronda de consultas con el Rey sin un pacto de Gobierno cerrado.**
+  El líder de Vox aseguró que su partido respaldará a Feijóo con o sin acuerdo programático previo. Felipe VI recibirá a los representantes de los partidos el 28 y el 29 de diciembre, con Abascal citado el martes a las 10 y Feijóo cerrando la ronda a las 12, antes de trasladar su propuesta a la presidenta del Congreso; el debate de investidura podría celebrarse la semana del 11 de enero.
 
 ## Economía
 
@@ -61,9 +61,9 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [TeleSUR (mundo, demócratas y republicanos rechazan una eventual operación militar de Trump contra Cuba)](https://www.telesurtv.net/democratas-republicanos-rechazan-trump-cuba/)
 - [El Heraldo (mundo, demócratas acusan a Trump de conspirar para lanzar una operación militar en Cuba)](https://www.elheraldo.co/mundo/2026/12/21/democratas-acusan-a-trump-de-conspirar-para-lanzar-una-operacion-militar-en-cuba/)
 - [elDiario.com (mundo, Trump: no contempla acción militar contra Cuba)](https://eldiario.com/2026/12/13/trump-no-accion-militar-cuba/)
-- [El Español (mundo, el PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox en las negociaciones para formar gobierno)](https://www.elespanol.com/espana/politica/20261221/pp-presidira-congreso-senado-llegar-acuerdo-vox-negociaciones-formar-gobierno/1003744502193_0.html)
-- [Moncloa (mundo, Feijóo cierra el acuerdo PP-Vox: los populares presidirán el Congreso y el Senado)](https://www.moncloa.com/2026/12/21/acuerdo-pp-vox-presidir-congreso-senado-3491245)
-- [Diario en Positivo (mundo, PP y Vox acuerdan las Mesas de Congreso y Senado, pero sin pacto programático antes del día 23)](https://www.diarioenpositivo.com/politica/pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado/20261221185913101367.html)
+- [El Independiente (mundo, Abascal da por hecha la investidura de Feijóo y apunta a que podrían llegar sin acuerdo a las consultas con el Rey)](https://www.elindependiente.com/espana/2026/12/22/abascal-da-por-hecha-la-investidura-de-feijoo-y-apunta-a-que-podrian-llegar-a-las-consultas-con-el-rey/)
+- [La Región (mundo, Felipe VI convoca las consultas de investidura para los días 28 y 29 de diciembre con Feijóo en el horizonte)](https://www.laregion.es/espana/felipe-vi-convoca-consultas-investidura_1_20261223-4542559.html)
+- [Moncloa (mundo, Vox llega a la ronda de consultas de investidura con el voto a Feijóo comprometido y sin pacto cerrado)](https://www.moncloa.com/2026/12/24/vox-ronda-consultas-investidura-feijoo-3493249/)
 - [The Objective (mundo, resultados de las elecciones generales: escaños, votos y participación del 29-N)](https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/)
 - [elDiario.es (mundo, última hora de las elecciones generales 2026: Vox, Senado y mayoría)](https://eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html)
 - [Ministerio del Interior (mundo, dispositivo de escrutinio provisional de las elecciones del 29N)](https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/)
