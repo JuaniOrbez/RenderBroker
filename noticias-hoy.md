@@ -1,13 +1,13 @@
-# Frecuencia Diaria — viernes 25 de diciembre de 2026
+# Frecuencia Diaria — sábado 26 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Mundo se actualiza con la confirmación de Abascal de que Vox respaldará la investidura de Feijóo, y con el calendario de la ronda de consultas con el Rey. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con las protestas violentas de seguidores de Netanyahu contra el nuevo gobierno de Eisenkot. Tecnología se actualiza con el repunte de bitcoin en Nochebuena. Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
-- **Bélgica entra en crisis política tras la segunda renuncia de Bart De Wever como primer ministro en poco más de un mes.**
-  De Wever dimitió el 12 de diciembre después de que fracasaran las negociaciones presupuestarias con sus socios de coalición sobre un ajuste de 10.000 millones de euros para 2029, con el país en un déficit del 5,2 por ciento del PIB. El rey Felipe aceptó la renuncia y mantuvo al Gobierno en funciones; días después, De Wever se mostró a favor de adelantar elecciones.
+- **Protestas violentas de seguidores de Netanyahu contra el nuevo gobierno de Eisenkot dejan decenas de policías heridos y detenidos en Israel.**
+  Manifestantes bloquearon una autopista en Tel Aviv e incendiaron un vehículo policial, mientras otro grupo atacó a agentes y periodistas en una protesta en la entrada de Jerusalén; hubo más de 40 policías heridos y decenas de detenidos. Eisenkot dijo que no cederá ante la violencia, y Netanyahu llamó a sus seguidores a movilizarse de nuevo este sábado, pero sin violencia, tras ser criticado por ataques previos contra trabajadores árabes.
 
 - **Demócratas y republicanos del Congreso de Estados Unidos rechazan una eventual operación militar de Trump contra Cuba.**
   Ante reportes de que la Casa Blanca planea una acción militar para desplazar a la cúpula cubana, legisladores de ambos partidos sostienen que un nuevo conflicto necesitaría antes el aval del Congreso. Gregory Meeks, quien presidirá el Comité de Asuntos Exteriores de la Cámara cuando asuma la nueva mayoría demócrata en enero, anunció una propuesta para impedir el uso de fondos en una guerra o «aventuras militares temerarias» contra la isla; Trump dijo que su gobierno «todavía» no contempla una intervención, pero calificó a Cuba de «nación fallida» y advirtió que «algo va a pasar» con la isla en los próximos dos años.
@@ -48,16 +48,18 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Italia multa a Meta con unos 887 millones de dólares por acceder sin consentimiento específico a fotos y videos de usuarios de Android.**
   La autoridad de protección de datos italiana le dio a la empresa 60 días para desactivar la función y pedir una autorización separada. Meta, con unos 20 millones de usuarios de Android afectados en Italia, dijo que recurrirá la sanción.
 
-- **Bitcoin se perfila como el gran perdedor de 2026, con una caída acumulada de alrededor del 50 por ciento, mayor que la del oro y los bonos.**
-  La moneda, que arrancó el año en torno a los 87.600 dólares, cotiza ahora cerca de los 43.000, tras cortar brevemente una racha de nueve semanas consecutivas de caídas. El mercado sigue golpeado por el desplome de comienzos de mes, motivado por el temor a que la inteligencia artificial pueda vulnerar la criptografía, y por salidas sostenidas de los fondos cotizados de bitcoin.
+- **Bitcoin repunta cerca del 6 por ciento en Nochebuena y roza los 50.000 dólares, aunque sigue camino a su peor año desde 2022.**
+  El salto, impulsado por una tregua comercial entre Estados Unidos y China y la baja del petróleo, llevó a la moneda de un mínimo de unos 45.900 dólares a cerca de 49.800. Aun así, bitcoin acumula una caída de alrededor del 48 por ciento desde que arrancó el año en torno a los 87.600 dólares, muy por encima de la del oro y los bonos.
 
 - **Anthropic debuta en el Nasdaq con una de las mayores salidas a bolsa de la historia, valorada en alrededor de un billón de dólares.**
   La empresa de inteligencia artificial, creadora de Claude, fijó el precio de su oferta pública inicial en 83 dólares por acción, para unos 980 millones de acciones. La cifra quedó muy por debajo de los 2 billones de dólares de valoración que se habían especulado meses atrás.
 
 ## Fuentes
 
-- [France 24 (mundo, colapsa el gobierno en Bélgica: el primer ministro dimite por falta de acuerdo presupuestario)](https://www.france24.com/es/europa/20261212-colapsa-el-gobierno-en-b%C3%A9lgica-el-primer-ministro-dimite-por-falta-de-acuerdo-presupuestario)
-- [Moncloa (mundo, cae el gobierno belga de De Wever al fracasar el presupuesto y el rey Felipe lo mantiene en funciones)](https://www.moncloa.com/2026/12/12/gobierno-belga-de-wever-presupuesto-3485976)
+- [Swissinfo (mundo, trece detenidos en Jerusalén en disturbios pro Netanyahu con ataques a policía y medios)](https://www.swissinfo.ch/spa/trece-detenidos-en-jerusal%C3%A9n-en-disturbios-pro-netanyahu-con-ataques-a-polic%C3%ADa-y-medios/92595771)
+- [C5N (mundo, más de 40 policías heridos en las protestas de partidarios de Netanyahu contra el nuevo gobierno de Israel)](https://www.c5n.com/mundo/mas-40-policias-heridos-las-protestas-partidarios-benjamin-netanyahu-contra-el-nuevo-gobierno-israel-n257709)
+- [Diario Panorama (mundo, una multitudinaria protesta de seguidores de Netanyahu dejó más de 50 heridos y 45 detenidos)](https://www.diariopanorama.com/noticia/576950/tension-israel-multitudinaria-protesta-seguidores-netanyahu-dejo-mas-50-heridos-45-detenidos)
+- [El Universal (mundo, Netanyahu pide a seguidores tomar las calles de nuevo contra gobierno de Eisenkot, llama a movilizarse sin violencia)](https://eluniversal.com.mx/mundo/netanyahu-pide-a-seguidores-tomar-las-calles-de-nuevo-contra-gobierno-de-eisenkot-llama-a-movilizarse-el-sabado-pero-sin-violencia)
 - [TeleSUR (mundo, demócratas y republicanos rechazan una eventual operación militar de Trump contra Cuba)](https://www.telesurtv.net/democratas-republicanos-rechazan-trump-cuba/)
 - [El Heraldo (mundo, demócratas acusan a Trump de conspirar para lanzar una operación militar en Cuba)](https://www.elheraldo.co/mundo/2026/12/21/democratas-acusan-a-trump-de-conspirar-para-lanzar-una-operacion-militar-en-cuba/)
 - [elDiario.com (mundo, Trump: no contempla acción militar contra Cuba)](https://eldiario.com/2026/12/13/trump-no-accion-militar-cuba/)
@@ -69,9 +71,14 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Ministerio del Interior (mundo, dispositivo de escrutinio provisional de las elecciones del 29N)](https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/)
 - [Democrata.es (mundo, encuesta 40dB acorta distancia entre PP y PSOE)](https://www.democrata.es/encuestas/elecciones-generales/encuesta-elecciones-generales-pp-pierde-seis-escanos-psoe-recorta-distancias/)
 - [Democrata.es (mundo, tracking diario Sigma Dos para las elecciones del 29N)](https://www.democrata.es/demodata/tracking-diario-sigma-dos-elecciones-29n/)
-- [Al Jazeera (mundo, España aprueba reformas de vivienda tras la huelga general)](https://www.aljazeera.com/news/2026/11/12/spain-approves-housing-reforms-after-nationwide-strike-after-costs)
+- [Al Jazeera (mundo, España aprueba reformas de vivienda tras la huelga general)](https://www.aljazeera.com/news/2026/11/12/spain-approves-housing-reforms-after-nationwide-strike-over-costs)
 - [Bolsamanía (mundo, el Congreso aprueba el decreto de medidas de vivienda)](https://www.bolsamania.com/noticias/economia/congreso-aprueba-decreto-medidas-vivienda-deja-caer-alquiler-indefinido--24146538.html)
 - [Democrata.es (mundo, promedio de encuestas para las elecciones generales)](https://www.democrata.es/encuestas/elecciones-generales/promedio-encuestas-elecciones-generales-adelanto-electoral-2026/)
+- [El Debate (mundo, la UCO pide investigar a Sánchez por su relación con la trama de las cloacas del PSOE)](https://www.eldebate.com/espana/20261202/uco-pide-investigar-sanchez-relacion-trama-cloacas-psoe_487792.html)
+- [Vozpópuli (mundo, la UCO pide investigar la relación de Pedro Sánchez con las cloacas del PSOE)](https://www.vozpopuli.com/tribunales/la-uco-pide-investigar-la-relacion-de-pedro-sanchez-con-las-cloacas-del-psoe.html)
+- [El Debate (mundo, Sánchez dimite como líder del PSOE y abandona su escaño)](https://www.eldebate.com/espana/20261130/pedro-sanchez-dimite-como-lider-psoe-perder-elecciones-convoca-gestora_486734.html)
+- [El Español (mundo, Sánchez dimite y no recogerá su acta: gestora hasta el próximo congreso)](https://www.elespanol.com/espana/politica/20261130/pedro-sanchez-dimite-secretario-general-psoe-perder-elecciones/1003744477699_0.html)
+- [La Tercera (mundo, Sánchez dimite como secretario general del PSOE)](https://www.latercera.com/mundo/noticia/pedro-sanchez-dimite-como-secretario-general-del-psoe-y-el-partido-estara-dirigido-por-una-comision-gestora/)
 - [Pasquale Pillitteri (economía, FMI y riesgo de burbuja de IA)](https://pasqualepillitteri.it/es/news/24794/burbuja-ia-fmi-avisa-650000-millones-deuda-nasdaq-cae)
 - [La República (economía, la Fed ajusta la tasa de interés en 25 pbs y cerrará 2026 en el rango 4-4,25%)](https://www.larepublica.co/globoeconomia/fed-ajusta-la-tasa-de-interes-en-25-pbs-y-cerrara-2026-en-rango-4-4-25-4543383)
 - [Forbes Argentina (economía, la Fed desafió a Trump y volvió a subir la tasa de interés, al rango 4-4,25%)](https://www.forbesargentina.com/money/la-fed-desafio-trump-volvio-subir-tasa-interes-llevo-rango-4-425-n104273)
@@ -88,11 +95,12 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Bloomberg (tecnología, Huang admite que chips de Nvidia fueron desviados a China, revirtiendo años de negativas)](https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china)
 - [CNBC (tecnología, legisladores dicen que Jensen Huang admitió el desvío de chips de Nvidia a China)](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
 - [La Jornada San Luis (tecnología, Huang promete reformar la venta de chips para impedir su desvío a China)](https://lajornadasanluis.com.mx/jensen-huang-jefe-de-nvidia-promete-reformar-la-venta-de-chips-para-impedir-su-desvio-a-china/)
-- [La República / Bloomberg (tecnología, bitcoin es el gran perdedor de 2026 con caída de 50% más que oro y bonos)](https://larepublica.co/globoeconomia/bitcoin-es-el-gran-perdedor-de-2026-con-caida-de-50-mas-que-oro-y-bonos-4548381)
-- [Cryptoticker (tecnología, mercado cripto 16 de diciembre de 2026: bitcoin en 43.800 dólares)](https://cryptoticker.io/es/mercado-cripto-16-de-diciembre-de-2026/)
+- [Dólar Hoy (tecnología, bitcoin sube 6% en Nochebuena y roza los US$ 50.000, pero va camino a un récord negativo)](https://dolarhoy.com/bitcoins/bitcoin-sube-6-en-nochebuena-y-roza-los-us-50-000-pero-va-camino-a-un-record-negativo-20261224151300)
+- [FinanceFeeds (tecnología, precio de Bitcoin $45,900: en camino al peor año desde 2022)](https://financefeeds.com/es/precio-bitcoin-45900-peor-ano-desde-2022/)
+- [VKTR (tecnología, Jensen Huang renuncia como consejero delegado de Nvidia)](https://www.vktr.com/ai-news/jensen-huang-resigns-as-nvidia-ceo-amid-fbi-scrutiny-and-affair-fallout/)
+- [El Nuevo Día / AP (tecnología, Italia multa a Meta por el acceso a fotos de Android)](https://www.elnuevodia.com/noticias/mundo/notas/italia-impone-multa-de-887-millones-a-meta-por-usar-fotos-y-videos-de-android-en-facebook/)
 - [Forbes Argentina (tecnología, Anthropic debuta en el Nasdaq)](https://www.forbesargentina.com/money/anthropic-debuta-nasdaq-us-81340-millones-crecimiento-costos-control-examen-n102906)
 - [InvestingLive (tecnología, precio de la OPI de Anthropic en 83 dólares)](https://investinglive.com/es/acciones/anthropic-confirma-un-precio-de-opi-de-83-para-980-millones-de-acciones-en-una-operacion-de-81-mil-millones/)
-- [El Nuevo Día / AP (tecnología, Italia multa a Meta por el acceso a fotos de Android)](https://www.elnuevodia.com/noticias/mundo/notas/italia-impone-multa-de-887-millones-a-meta-por-usar-fotos-y-videos-de-android-en-facebook/)
 
 ---
 *Generado automáticamente. Este archivo se sobrescribe cada día con las noticias nuevas — siempre contiene la edición más reciente.*
