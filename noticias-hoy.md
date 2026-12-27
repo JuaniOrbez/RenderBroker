@@ -1,8 +1,8 @@
-# Frecuencia Diaria — sábado 26 de diciembre de 2026
+# Frecuencia Diaria — domingo 27 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Mundo se actualiza con las protestas violentas de seguidores de Netanyahu contra el nuevo gobierno de Eisenkot. Tecnología se actualiza con el repunte de bitcoin en Nochebuena. Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Tecnología se actualiza con la confirmación de que bitcoin superó los 50.000 dólares el día de Navidad. Mundo, Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
@@ -48,8 +48,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Italia multa a Meta con unos 887 millones de dólares por acceder sin consentimiento específico a fotos y videos de usuarios de Android.**
   La autoridad de protección de datos italiana le dio a la empresa 60 días para desactivar la función y pedir una autorización separada. Meta, con unos 20 millones de usuarios de Android afectados en Italia, dijo que recurrirá la sanción.
 
-- **Bitcoin repunta cerca del 6 por ciento en Nochebuena y roza los 50.000 dólares, aunque sigue camino a su peor año desde 2022.**
-  El salto, impulsado por una tregua comercial entre Estados Unidos y China y la baja del petróleo, llevó a la moneda de un mínimo de unos 45.900 dólares a cerca de 49.800. Aun así, bitcoin acumula una caída de alrededor del 48 por ciento desde que arrancó el año en torno a los 87.600 dólares, muy por encima de la del oro y los bonos.
+- **Bitcoin supera los 50.000 dólares el día de Navidad por primera vez desde el 10 de diciembre, en un repunte que los analistas ven todavía frágil.**
+  La moneda, impulsada por una tregua comercial entre Estados Unidos y China y la baja del petróleo, llegó a cotizar cerca de 50.300 dólares tras un mínimo de unos 45.900 la semana anterior. Pese al salto, el índice de miedo y codicia del mercado cripto seguía en zona de miedo extremo, y bitcoin acumula una caída de alrededor del 42 por ciento en lo que va de 2026.
 
 - **Anthropic debuta en el Nasdaq con una de las mayores salidas a bolsa de la historia, valorada en alrededor de un billón de dólares.**
   La empresa de inteligencia artificial, creadora de Claude, fijó el precio de su oferta pública inicial en 83 dólares por acción, para unos 980 millones de acciones. La cifra quedó muy por debajo de los 2 billones de dólares de valoración que se habían especulado meses atrás.
@@ -95,8 +95,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Bloomberg (tecnología, Huang admite que chips de Nvidia fueron desviados a China, revirtiendo años de negativas)](https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china)
 - [CNBC (tecnología, legisladores dicen que Jensen Huang admitió el desvío de chips de Nvidia a China)](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
 - [La Jornada San Luis (tecnología, Huang promete reformar la venta de chips para impedir su desvío a China)](https://lajornadasanluis.com.mx/jensen-huang-jefe-de-nvidia-promete-reformar-la-venta-de-chips-para-impedir-su-desvio-a-china/)
-- [Dólar Hoy (tecnología, bitcoin sube 6% en Nochebuena y roza los US$ 50.000, pero va camino a un récord negativo)](https://dolarhoy.com/bitcoins/bitcoin-sube-6-en-nochebuena-y-roza-los-us-50-000-pero-va-camino-a-un-record-negativo-20261224151300)
-- [FinanceFeeds (tecnología, precio de Bitcoin $45,900: en camino al peor año desde 2022)](https://financefeeds.com/es/precio-bitcoin-45900-peor-ano-desde-2022/)
+- [FinanceFeeds (tecnología, precio de Bitcoin supera los 50.000 dólares el día de Navidad por primera vez desde el 10 de diciembre)](https://financefeeds.com/es/precio-bitcoin-supera-50000-navidad/)
+- [Cryptoticker (tecnología, mercado cripto 25 de diciembre de 2026: bitcoin a 50.300 dólares)](https://cryptoticker.io/es/mercado-cripto-25-diciembre-2026/)
 - [VKTR (tecnología, Jensen Huang renuncia como consejero delegado de Nvidia)](https://www.vktr.com/ai-news/jensen-huang-resigns-as-nvidia-ceo-amid-fbi-scrutiny-and-affair-fallout/)
 - [El Nuevo Día / AP (tecnología, Italia multa a Meta por el acceso a fotos de Android)](https://www.elnuevodia.com/noticias/mundo/notas/italia-impone-multa-de-887-millones-a-meta-por-usar-fotos-y-videos-de-android-en-facebook/)
 - [Forbes Argentina (tecnología, Anthropic debuta en el Nasdaq)](https://www.forbesargentina.com/money/anthropic-debuta-nasdaq-us-81340-millones-crecimiento-costos-control-examen-n102906)
