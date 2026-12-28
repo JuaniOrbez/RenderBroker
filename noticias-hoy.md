@@ -1,8 +1,8 @@
-# Frecuencia Diaria — domingo 27 de diciembre de 2026
+# Frecuencia Diaria — lunes 28 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Tecnología se actualiza con la confirmación de que bitcoin superó los 50.000 dólares el día de Navidad. Mundo, Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: ninguna de las cuatro categorías tuvo cobertura nueva verificable hoy, así que esta edición mantiene el contenido de la última edición confirmada.*
 
 ## Mundo
 
