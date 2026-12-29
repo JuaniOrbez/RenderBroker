@@ -1,8 +1,8 @@
-# Frecuencia Diaria — lunes 28 de diciembre de 2026
+# Frecuencia Diaria — martes 29 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: ninguna de las cuatro categorías tuvo cobertura nueva verificable hoy, así que esta edición mantiene el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con el cierre hoy de la ronda de consultas de Felipe VI para la investidura de Feijóo. Tecnología se actualiza con el retroceso de bitcoin tras su repunte navideño. Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
@@ -12,8 +12,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Demócratas y republicanos del Congreso de Estados Unidos rechazan una eventual operación militar de Trump contra Cuba.**
   Ante reportes de que la Casa Blanca planea una acción militar para desplazar a la cúpula cubana, legisladores de ambos partidos sostienen que un nuevo conflicto necesitaría antes el aval del Congreso. Gregory Meeks, quien presidirá el Comité de Asuntos Exteriores de la Cámara cuando asuma la nueva mayoría demócrata en enero, anunció una propuesta para impedir el uso de fondos en una guerra o «aventuras militares temerarias» contra la isla; Trump dijo que su gobierno «todavía» no contempla una intervención, pero calificó a Cuba de «nación fallida» y advirtió que «algo va a pasar» con la isla en los próximos dos años.
 
-- **Abascal da por hecha la investidura de Feijóo, aunque PP y Vox podrían llegar a la ronda de consultas con el Rey sin un pacto de Gobierno cerrado.**
-  El líder de Vox aseguró que su partido respaldará a Feijóo con o sin acuerdo programático previo. Felipe VI recibirá a los representantes de los partidos el 28 y el 29 de diciembre, con Abascal citado el martes a las 10 y Feijóo cerrando la ronda a las 12, antes de trasladar su propuesta a la presidenta del Congreso; el debate de investidura podría celebrarse la semana del 11 de enero.
+- **Felipe VI cierra hoy, con Feijóo, su ronda de consultas para proponer un candidato a la investidura, mientras los partidos independentistas la boicotean.**
+  El Rey recibe este martes a Abascal, después a Armengol en representación de la gestora del PSOE, y cierra la ronda con Feijóo a las 12 del mediodía, antes de trasladar su propuesta a la presidenta del Congreso. Bildu, ERC, BNG, Junts y Adelante Andalucía anunciaron que no acudirán a la cita, pese a que Feijóo les pidió reconsiderar, mientras Vox mantiene su apoyo condicionado a que el PP no acepte un «cordón sanitario» contra el partido de Abascal.
 
 ## Economía
 
@@ -48,8 +48,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Italia multa a Meta con unos 887 millones de dólares por acceder sin consentimiento específico a fotos y videos de usuarios de Android.**
   La autoridad de protección de datos italiana le dio a la empresa 60 días para desactivar la función y pedir una autorización separada. Meta, con unos 20 millones de usuarios de Android afectados en Italia, dijo que recurrirá la sanción.
 
-- **Bitcoin supera los 50.000 dólares el día de Navidad por primera vez desde el 10 de diciembre, en un repunte que los analistas ven todavía frágil.**
-  La moneda, impulsada por una tregua comercial entre Estados Unidos y China y la baja del petróleo, llegó a cotizar cerca de 50.300 dólares tras un mínimo de unos 45.900 la semana anterior. Pese al salto, el índice de miedo y codicia del mercado cripto seguía en zona de miedo extremo, y bitcoin acumula una caída de alrededor del 42 por ciento en lo que va de 2026.
+- **El repunte navideño de bitcoin por encima de los 50.000 dólares se desvanece y la moneda retrocede a unos 48.900.**
+  La caída llega después de que el precio llegara a cotizar cerca de 50.700 dólares en Nochebuena, impulsado por una tregua comercial entre Estados Unidos y China. El mercado cripto sigue en zona de miedo extremo según su índice de sentimiento, y bitcoin acumula una caída de alrededor del 44 por ciento en lo que va de 2026.
 
 - **Anthropic debuta en el Nasdaq con una de las mayores salidas a bolsa de la historia, valorada en alrededor de un billón de dólares.**
   La empresa de inteligencia artificial, creadora de Claude, fijó el precio de su oferta pública inicial en 83 dólares por acción, para unos 980 millones de acciones. La cifra quedó muy por debajo de los 2 billones de dólares de valoración que se habían especulado meses atrás.
@@ -63,9 +63,9 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [TeleSUR (mundo, demócratas y republicanos rechazan una eventual operación militar de Trump contra Cuba)](https://www.telesurtv.net/democratas-republicanos-rechazan-trump-cuba/)
 - [El Heraldo (mundo, demócratas acusan a Trump de conspirar para lanzar una operación militar en Cuba)](https://www.elheraldo.co/mundo/2026/12/21/democratas-acusan-a-trump-de-conspirar-para-lanzar-una-operacion-militar-en-cuba/)
 - [elDiario.com (mundo, Trump: no contempla acción militar contra Cuba)](https://eldiario.com/2026/12/13/trump-no-accion-militar-cuba/)
-- [El Independiente (mundo, Abascal da por hecha la investidura de Feijóo y apunta a que podrían llegar sin acuerdo a las consultas con el Rey)](https://www.elindependiente.com/espana/2026/12/22/abascal-da-por-hecha-la-investidura-de-feijoo-y-apunta-a-que-podrian-llegar-a-las-consultas-con-el-rey/)
-- [La Región (mundo, Felipe VI convoca las consultas de investidura para los días 28 y 29 de diciembre con Feijóo en el horizonte)](https://www.laregion.es/espana/felipe-vi-convoca-consultas-investidura_1_20261223-4542559.html)
-- [Moncloa (mundo, Vox llega a la ronda de consultas de investidura con el voto a Feijóo comprometido y sin pacto cerrado)](https://www.moncloa.com/2026/12/24/vox-ronda-consultas-investidura-feijoo-3493249/)
+- [Infobae (mundo, el Rey Felipe VI abre la ronda de consultas este lunes: comienza la cuenta atrás para investir a Alberto Núñez Feijóo)](https://www.infobae.com/espana/2026/12/27/el-rey-felipe-vi-abre-la-ronda-de-consultas-este-lunes-comienza-la-cuenta-atras-para-investir-a-alberto-nunez-feijoo-despues-de-navidades/)
+- [okdiario (mundo, Felipe VI cita a los partidos el 28 y 29 de diciembre para iniciar la ronda de consultas para la investidura de Feijóo)](https://okdiario.com/espana/felipe-vi-cita-partidos-28-29-diciembre-iniciar-ronda-consultas-investidura-feijoo-21463273/)
+- [El Español (mundo, Feijóo pide a los partidos separatistas que no den plantón al Rey)](https://www.elespanol.com/espana/politica/20261227/feijoo-pide-partidos-separatistas-no-den-planton-rey-no-puede-disfrazar-rebeldia-mala-educacion/1003744508091_0.html)
 - [The Objective (mundo, resultados de las elecciones generales: escaños, votos y participación del 29-N)](https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/)
 - [elDiario.es (mundo, última hora de las elecciones generales 2026: Vox, Senado y mayoría)](https://eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html)
 - [Ministerio del Interior (mundo, dispositivo de escrutinio provisional de las elecciones del 29N)](https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/)
@@ -95,8 +95,7 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Bloomberg (tecnología, Huang admite que chips de Nvidia fueron desviados a China, revirtiendo años de negativas)](https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china)
 - [CNBC (tecnología, legisladores dicen que Jensen Huang admitió el desvío de chips de Nvidia a China)](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
 - [La Jornada San Luis (tecnología, Huang promete reformar la venta de chips para impedir su desvío a China)](https://lajornadasanluis.com.mx/jensen-huang-jefe-de-nvidia-promete-reformar-la-venta-de-chips-para-impedir-su-desvio-a-china/)
-- [FinanceFeeds (tecnología, precio de Bitcoin supera los 50.000 dólares el día de Navidad por primera vez desde el 10 de diciembre)](https://financefeeds.com/es/precio-bitcoin-supera-50000-navidad/)
-- [Cryptoticker (tecnología, mercado cripto 25 de diciembre de 2026: bitcoin a 50.300 dólares)](https://cryptoticker.io/es/mercado-cripto-25-diciembre-2026/)
+- [FinanceFeeds (tecnología, precio de Bitcoin $48,900: el ascenso navideño por encima de $50K se desvanece)](https://financefeeds.com/es/precio-bitcoin-48900-ascenso-navideno-por-encima-50000-se-desvanece/)
 - [VKTR (tecnología, Jensen Huang renuncia como consejero delegado de Nvidia)](https://www.vktr.com/ai-news/jensen-huang-resigns-as-nvidia-ceo-amid-fbi-scrutiny-and-affair-fallout/)
 - [El Nuevo Día / AP (tecnología, Italia multa a Meta por el acceso a fotos de Android)](https://www.elnuevodia.com/noticias/mundo/notas/italia-impone-multa-de-887-millones-a-meta-por-usar-fotos-y-videos-de-android-en-facebook/)
 - [Forbes Argentina (tecnología, Anthropic debuta en el Nasdaq)](https://www.forbesargentina.com/money/anthropic-debuta-nasdaq-us-81340-millones-crecimiento-costos-control-examen-n102906)
