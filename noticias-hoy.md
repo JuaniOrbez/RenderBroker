@@ -1,8 +1,8 @@
-# Frecuencia Diaria — martes 29 de diciembre de 2026
+# Frecuencia Diaria — miércoles 30 de diciembre de 2026
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Mundo se actualiza con el cierre hoy de la ronda de consultas de Felipe VI para la investidura de Feijóo. Tecnología se actualiza con el retroceso de bitcoin tras su repunte navideño. Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza para reflejar que la ronda de consultas de Felipe VI ya se completó, aunque sin resultado oficial confirmado todavía. Economía, Política y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
@@ -12,8 +12,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Demócratas y republicanos del Congreso de Estados Unidos rechazan una eventual operación militar de Trump contra Cuba.**
   Ante reportes de que la Casa Blanca planea una acción militar para desplazar a la cúpula cubana, legisladores de ambos partidos sostienen que un nuevo conflicto necesitaría antes el aval del Congreso. Gregory Meeks, quien presidirá el Comité de Asuntos Exteriores de la Cámara cuando asuma la nueva mayoría demócrata en enero, anunció una propuesta para impedir el uso de fondos en una guerra o «aventuras militares temerarias» contra la isla; Trump dijo que su gobierno «todavía» no contempla una intervención, pero calificó a Cuba de «nación fallida» y advirtió que «algo va a pasar» con la isla en los próximos dos años.
 
-- **Felipe VI cierra hoy, con Feijóo, su ronda de consultas para proponer un candidato a la investidura, mientras los partidos independentistas la boicotean.**
-  El Rey recibe este martes a Abascal, después a Armengol en representación de la gestora del PSOE, y cierra la ronda con Feijóo a las 12 del mediodía, antes de trasladar su propuesta a la presidenta del Congreso. Bildu, ERC, BNG, Junts y Adelante Andalucía anunciaron que no acudirán a la cita, pese a que Feijóo les pidió reconsiderar, mientras Vox mantiene su apoyo condicionado a que el PP no acepte un «cordón sanitario» contra el partido de Abascal.
+- **Felipe VI completó su ronda de consultas con Feijóo como última cita, con la investidura del líder del PP encaminada pero sin resultado oficial confirmado.**
+  El Rey recibió el martes a Abascal, después a Armengol en representación de la gestora del PSOE, y cerró la ronda con Feijóo al mediodía, antes de trasladar su decisión a la presidenta del Congreso. Bildu, ERC, BNG, Junts y Adelante Andalucía no acudieron a la cita pese al pedido de Feijóo de reconsiderar, mientras Vox mantiene su apoyo condicionado a que el PP no acepte un «cordón sanitario» contra el partido de Abascal.
 
 ## Economía
 
