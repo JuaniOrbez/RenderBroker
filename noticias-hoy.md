@@ -1,8 +1,8 @@
-# Frecuencia Diaria — jueves 31 de diciembre de 2026
+# Frecuencia Diaria — viernes 1 de enero de 2027
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: Mundo se actualiza con el nombramiento de una secretaria general interina en la ONU y con la propuesta formal del Rey a Feijóo como candidato a la investidura. Política se actualiza con la apertura de un canal reservado entre la Casa Blanca y la oposición demócrata. Economía y Tecnología no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: ¡Feliz Año Nuevo! Mundo se actualiza con la fecha confirmada del debate de investidura de Feijóo. Tecnología se actualiza con el cierre anual de bitcoin. Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
@@ -12,8 +12,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Demócratas y republicanos del Congreso de Estados Unidos rechazan una eventual operación militar de Trump contra Cuba.**
   Ante reportes de que la Casa Blanca planea una acción militar para desplazar a la cúpula cubana, legisladores de ambos partidos sostienen que un nuevo conflicto necesitaría antes el aval del Congreso. Gregory Meeks, quien presidirá el Comité de Asuntos Exteriores de la Cámara cuando asuma la nueva mayoría demócrata en enero, anunció una propuesta para impedir el uso de fondos en una guerra o «aventuras militares temerarias» contra la isla; Trump dijo que su gobierno «todavía» no contempla una intervención, pero calificó a Cuba de «nación fallida» y advirtió que «algo va a pasar» con la isla en los próximos dos años.
 
-- **El Rey propone formalmente a Feijóo como candidato a la investidura, aunque por ahora solo Vox y UPN confirmaron su apoyo.**
-  Felipe VI hizo la propuesta tras concluir su ronda de consultas, y Feijóo aspira a celebrar el debate de investidura el 11 o 12 de enero, mientras las negociaciones de un pacto de Gobierno entre el PP y Vox continúan abiertas. Los partidos independentistas que boicotearon la ronda de consultas no han adelantado su posición de voto.
+- **Feijóo ya tiene asegurados los votos para ser investido presidente el 12 y 13 de enero, aunque el formato del pacto con Vox sigue sin cerrarse.**
+  La presidenta del Congreso fijó esas fechas para el debate, después de que Abascal confirmara que sus diputados respaldarán la investidura. Vox tiene ahora unos 15 días para decidir si su apoyo será solo externo o si entra al Gobierno, algo que Feijóo sitúa como su «prioridad» para dar estabilidad, aunque garantizó el cambio «con o sin» esa coalición.
 
 ## Economía
 
@@ -48,8 +48,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - **Italia multa a Meta con unos 887 millones de dólares por acceder sin consentimiento específico a fotos y videos de usuarios de Android.**
   La autoridad de protección de datos italiana le dio a la empresa 60 días para desactivar la función y pedir una autorización separada. Meta, con unos 20 millones de usuarios de Android afectados en Italia, dijo que recurrirá la sanción.
 
-- **El repunte navideño de bitcoin por encima de los 50.000 dólares se desvanece y la moneda retrocede a unos 48.900.**
-  La caída llega después de que el precio llegara a cotizar cerca de 50.700 dólares en Nochebuena, impulsado por una tregua comercial entre Estados Unidos y China. El mercado cripto sigue en zona de miedo extremo según su índice de sentimiento, y bitcoin acumula una caída de alrededor del 44 por ciento en lo que va de 2026.
+- **Bitcoin cierra 2026 en torno a los 48.600 dólares, con una caída de casi el 45 por ciento en el año, su peor desempeño desde 2022.**
+  La moneda había arrancado el año cerca de los 87.600 dólares, y sus fondos cotizados en Estados Unidos acumularon más de 7.000 millones de dólares en salidas netas durante 2026. Pese al cierre negativo, algunos analistas ven margen para un rebote en enero.
 
 - **Anthropic debuta en el Nasdaq con una de las mayores salidas a bolsa de la historia, valorada en alrededor de un billón de dólares.**
   La empresa de inteligencia artificial, creadora de Claude, fijó el precio de su oferta pública inicial en 83 dólares por acción, para unos 980 millones de acciones. La cifra quedó muy por debajo de los 2 billones de dólares de valoración que se habían especulado meses atrás.
@@ -62,8 +62,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [TeleSUR (mundo, demócratas y republicanos rechazan una eventual operación militar de Trump contra Cuba)](https://www.telesurtv.net/democratas-republicanos-rechazan-trump-cuba/)
 - [El Heraldo (mundo, demócratas acusan a Trump de conspirar para lanzar una operación militar en Cuba)](https://www.elheraldo.co/mundo/2026/12/21/democratas-acusan-a-trump-de-conspirar-para-lanzar-una-operacion-militar-en-cuba/)
 - [elDiario.com (mundo, Trump: no contempla acción militar contra Cuba)](https://eldiario.com/2026/12/13/trump-no-accion-militar-cuba/)
-- [El Observador (mundo, el Rey Felipe VI propone a Alberto Núñez Feijóo presidir el nuevo Gobierno de España)](https://www.elobservador.com.uy/espana/actualidad/el-rey-felipe-vi-propone-alberto-nunez-feijoo-presidir-el-nuevo-gobierno-espana-n6068566)
-- [Diari de Tarragona (mundo, Felipe VI propone a Alberto Núñez Feijóo candidato a la presidencia del Gobierno español)](https://www.diarimes.com/es/actualidad/261229/felipe-vi-propone-alberto-nunez-feijoo-candidato-presidencia-gobierno-espanol_248702.html)
+- [Moncloa (mundo, investidura de Feijóo: 15 días a Vox para decidir su entrada en el Gobierno y debate el 12 y 13 de enero)](https://www.moncloa.com/2026/12/30/investidura-feijoo-15-dias-vox-3496676/)
+- [Democrata.es (mundo, Feijóo sitúa la entrada de Vox en el Gobierno como su prioridad: «es la mejor fórmula para dar estabilidad a la nación»)](https://www.democrata.es/politica/feijoo-situa-la-entrada-de-vox-en-el-gobierno-como-su-prioridad-es-la-mejor-formula-para-dar-estabilidad-a-la-nacion/)
 - [The Objective (mundo, resultados de las elecciones generales: escaños, votos y participación del 29-N)](https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/)
 - [elDiario.es (mundo, última hora de las elecciones generales 2026: Vox, Senado y mayoría)](https://eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html)
 - [Ministerio del Interior (mundo, dispositivo de escrutinio provisional de las elecciones del 29N)](https://www.interior.gob.es/opencms/es/detalle/articulo/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/)
@@ -93,7 +93,8 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Bloomberg (tecnología, Huang admite que chips de Nvidia fueron desviados a China, revirtiendo años de negativas)](https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china)
 - [CNBC (tecnología, legisladores dicen que Jensen Huang admitió el desvío de chips de Nvidia a China)](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)
 - [La Jornada San Luis (tecnología, Huang promete reformar la venta de chips para impedir su desvío a China)](https://lajornadasanluis.com.mx/jensen-huang-jefe-de-nvidia-promete-reformar-la-venta-de-chips-para-impedir-su-desvio-a-china/)
-- [FinanceFeeds (tecnología, precio de Bitcoin $48,900: el ascenso navideño por encima de $50K se desvanece)](https://financefeeds.com/es/precio-bitcoin-48900-ascenso-navideno-por-encima-50000-se-desvanece/)
+- [Merca2 (tecnología, precio Bitcoin 2026: BTC cierra en 48.600 dólares y firma su peor año desde 2022)](https://www.merca2.es/2026/12/30/precio-bitcoin-2026-peor-caida-44-2595590/)
+- [Portafolio (tecnología, bitcoin se encamina a cerrar 2026 con una bajada de 45% y un récord histórico de pérdidas)](https://www.portafolio.co/internacional/bitcoin-se-encamina-a-cerrar-2026-con-una-bajada-de-45-y-un-record-historico-de-perdidas-509301)
 - [VKTR (tecnología, Jensen Huang renuncia como consejero delegado de Nvidia)](https://www.vktr.com/ai-news/jensen-huang-resigns-as-nvidia-ceo-amid-fbi-scrutiny-and-affair-fallout/)
 - [El Nuevo Día / AP (tecnología, Italia multa a Meta por el acceso a fotos de Android)](https://www.elnuevodia.com/noticias/mundo/notas/italia-impone-multa-de-887-millones-a-meta-por-usar-fotos-y-videos-de-android-en-facebook/)
 - [Forbes Argentina (tecnología, Anthropic debuta en el Nasdaq)](https://www.forbesargentina.com/money/anthropic-debuta-nasdaq-us-81340-millones-crecimiento-costos-control-examen-n102906)
