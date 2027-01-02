@@ -1,16 +1,16 @@
-# Frecuencia Diaria — viernes 1 de enero de 2027
+# Frecuencia Diaria — sábado 2 de enero de 2027
 
 Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 
-*Nota: ¡Feliz Año Nuevo! Mundo se actualiza con la fecha confirmada del debate de investidura de Feijóo. Tecnología se actualiza con el cierre anual de bitcoin. Economía y Política no tuvieron cobertura nueva verificable hoy, así que mantienen el contenido de la última edición confirmada.*
+*Nota: Mundo se actualiza con la confirmación de que Estados Unidos bombardeó instalaciones militares cubanas el 28 de diciembre y ahora evalúa una segunda ronda de ataques. Economía, Política y Tecnología no tuvieron cobertura nueva y confiable hoy, así que mantienen el contenido de la última edición confirmada.*
 
 ## Mundo
 
 - **La ONU se queda sin secretario general electo y nombra a Catherine Pollard como interina tras once intentos fallidos de elegir al sucesor de Guterres.**
   El Consejo de Seguridad no logró que ninguno de los candidatos reuniera el apoyo de sus cinco miembros permanentes, así que recomendó por aclamación a Pollard, de Guyana, para ocupar el cargo de forma interina desde el 1 de enero hasta fines de febrero, a la espera de la aprobación formal de la Asamblea General. Guterres deja el cargo este 31 de diciembre tras diez años al frente del organismo.
 
-- **Demócratas y republicanos del Congreso de Estados Unidos rechazan una eventual operación militar de Trump contra Cuba.**
-  Ante reportes de que la Casa Blanca planea una acción militar para desplazar a la cúpula cubana, legisladores de ambos partidos sostienen que un nuevo conflicto necesitaría antes el aval del Congreso. Gregory Meeks, quien presidirá el Comité de Asuntos Exteriores de la Cámara cuando asuma la nueva mayoría demócrata en enero, anunció una propuesta para impedir el uso de fondos en una guerra o «aventuras militares temerarias» contra la isla; Trump dijo que su gobierno «todavía» no contempla una intervención, pero calificó a Cuba de «nación fallida» y advirtió que «algo va a pasar» con la isla en los próximos dos años.
+- **Estados Unidos bombardea instalaciones militares en Cuba por primera vez desde 1961, y el Pentágono se prepara para una posible segunda ronda de ataques.**
+  Los aviones atacaron el 28 de diciembre un astillero naval en La Habana que, según Washington, fabricaba drones que amenazaban territorio estadounidense; Cuba reconoció esa producción pero negó que representara una amenaza, y el presidente Díaz-Canel calificó el ataque de «crimen internacional». The Wall Street Journal informó que el Pentágono trasladó equipo militar ofensivo cerca de la isla, aunque Trump no tomó una decisión definitiva y agencias de inteligencia dijeron al Congreso que no hay pruebas de un ataque cubano inminente.
 
 - **Feijóo ya tiene asegurados los votos para ser investido presidente el 12 y 13 de enero, aunque el formato del pacto con Vox sigue sin cerrarse.**
   La presidenta del Congreso fijó esas fechas para el debate, después de que Abascal confirmara que sus diputados respaldarán la investidura. Vox tiene ahora unos 15 días para decidir si su apoyo será solo externo o si entra al Gobierno, algo que Feijóo sitúa como su «prioridad» para dar estabilidad, aunque garantizó el cambio «con o sin» esa coalición.
@@ -59,9 +59,9 @@ Resumen diario de noticias: Mundo, Economía, Política y Tecnología.
 - [Euronews (mundo, el Consejo de Seguridad no consigue elegir al sucesor de António Guterres)](https://es.euronews.com/2026/12/17/el-consejo-de-seguridad-no-consigue-elegir-al-sucesor-de-antonio-guterres)
 - [El Heraldo (mundo, el Consejo de Seguridad propone a Catherine Pollard como secretaria general interina de la ONU)](https://www.elheraldo.co/mundo/2026/12/21/consejo-de-seguridad-propone-a-catherine-pollard-como-secretaria-general-interina-de-onu/)
 - [CRHoy (mundo, el Consejo de Seguridad de la ONU recomienda a Pollard como secretaria general interina)](https://crhoy.com/mundo/consejo-de-seguridad-de-la-onu-recomienda-a-pollard-como-secretaria-general-interina/)
-- [TeleSUR (mundo, demócratas y republicanos rechazan una eventual operación militar de Trump contra Cuba)](https://www.telesurtv.net/democratas-republicanos-rechazan-trump-cuba/)
-- [El Heraldo (mundo, demócratas acusan a Trump de conspirar para lanzar una operación militar en Cuba)](https://www.elheraldo.co/mundo/2026/12/21/democratas-acusan-a-trump-de-conspirar-para-lanzar-una-operacion-militar-en-cuba/)
-- [elDiario.com (mundo, Trump: no contempla acción militar contra Cuba)](https://eldiario.com/2026/12/13/trump-no-accion-militar-cuba/)
+- [Infobae (mundo, Estados Unidos se prepara para una posible segunda ronda de ataques contra Cuba: trasladó equipo militar cerca de la isla)](https://www.infobae.com/estados-unidos/2027/01/01/estados-unidos-se-prepara-para-una-posible-segunda-ronda-de-ataques-contra-cuba-traslado-equipo-militar-cerca-de-la-isla/)
+- [Proceso (mundo, agencias de inteligencia de EU informan al Congreso sin dar pruebas de un ataque inminente de Cuba)](https://www.proceso.com.mx/internacional/2027/1/1/agencias-de-inteligencia-de-eu-informan-al-congreso-sin-dar-pruebas-de-un-ataque-inminente-de-cuba-386513.html)
+- [CiberCuba (mundo, EE.UU. prepara una posible segunda ronda de ataques contra Cuba, revela The Wall Street Journal)](https://cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349939-eeuu-prepara-posible-segunda-ronda-ataques-contra)
 - [Moncloa (mundo, investidura de Feijóo: 15 días a Vox para decidir su entrada en el Gobierno y debate el 12 y 13 de enero)](https://www.moncloa.com/2026/12/30/investidura-feijoo-15-dias-vox-3496676/)
 - [Democrata.es (mundo, Feijóo sitúa la entrada de Vox en el Gobierno como su prioridad: «es la mejor fórmula para dar estabilidad a la nación»)](https://www.democrata.es/politica/feijoo-situa-la-entrada-de-vox-en-el-gobierno-como-su-prioridad-es-la-mejor-formula-para-dar-estabilidad-a-la-nacion/)
 - [The Objective (mundo, resultados de las elecciones generales: escaños, votos y participación del 29-N)](https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/)
